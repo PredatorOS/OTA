@@ -1,0 +1,26 @@
+{
+  "title": "What's new in PredatorOS",
+  "hello_subtitle": "PredatorOS 1.0 (Apex) — Android 17",
+  "highlights": [
+    {
+      "title": "PredatorWings Customization Hub",
+      "summary": "All customizations are now front and center at the top of Settings with a colorful Bubble Nav Bar and dedicated tabs."
+    },
+    {
+      "title": "Bento Settings & About Phone",
+      "summary": "A redesigned Material 3 Expressive Settings homepage and About Phone spec dashboard with quick access to PredatorWings, About, and System."
+    },
+    {
+      "title": "Liquid Glass & Dynamic Island",
+      "summary": "Refractive Liquid Glass surfaces, COS experience options, and interactive LunarisBar / Dynamic Island popups."
+    },
+    {
+      "title": "Predator DeX",
+      "summary": "Turn your phone into a desktop workstation with dock, Launchpad, Control Centre, and phone-as-touchpad support."
+    },
+    {
+      "title": "Enhanced TrickyStore & Keybox Tools",
+      "summary": "Import, validate, export, and inspect keybox details directly from PredatorWings with improved Play Integrity protection."
+    }
+  ]
+}
