@@ -8,7 +8,7 @@
         "ota_property_files": "payload_metadata.bin:5017:256726,payload.bin:5017:5148241503,payload_properties.txt:5148246578:156,apex_info.pb:2365:1508,care_map.pb:3920:1030,metadata:69:701,metadata.pb:838:1479",
         "sha256": "f7acf97eabaade8b27e559c1e311646945877722f23cd092104d6d52629e2dea",
         "size": 5148250062,
-        "url": "https://github.com/PredatorOS/OTA/releases/download/1.0/PredatorOS-1.0-apex-20261206-gms-annibale.zip"
+        "url": "https://sourceforge.net/projects/predatoros/files/annibale/PredatorOS-1.0-apex-20261206-gms-annibale.zip/download"
       }
     ],
     "type": "official",
