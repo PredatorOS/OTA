@@ -1,23 +1,14 @@
 [
   {
-    "datetime": 1796649682,
+    "datetime": 1796652193,
     "files": [
       {
         "filename": "PredatorOS-1.0-apex-20261207-gms-annibale.zip",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:5017:256726,payload.bin:5017:5148284052,payload_properties.txt:5148289127:156,apex_info.pb:2365:1508,care_map.pb:3920:1030,metadata:69:701,metadata.pb:838:1479",
-        "sha256": "6ca316e01662b1fd8985c75142bc6ba4364493081079bbd1104e178a3b28003f",
-        "size": 5148292611,
+        "ota_property_files": "payload_metadata.bin:5017:256818,payload.bin:5017:5148959405,payload_properties.txt:5148964480:156,apex_info.pb:2365:1508,care_map.pb:3920:1030,metadata:69:701,metadata.pb:838:1479",
+        "sha256": "ec014cd798717d77c46fbeda371af0ad1abb71ec7c58764ab31cf861aa90be27",
+        "size": 5148967964,
         "url": "https://sourceforge.net/projects/predatoros/files/annibale/PredatorOS-1.0-apex-20261207-gms-annibale.zip/download"
-      },
-      {
-        "filename": "PredatorOS-1.0-apex-20261207-gms-annibale-delta.zip",
-        "incremental_from": "1796648173",
-        "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:6322:457614,payload.bin:6322:24086946,payload_properties.txt:24093326:154,apex_info.pb:3463:1735,care_map.pb:5245:1030,metadata:69:823,metadata.pb:960:2455",
-        "sha256": "75d7eae9b9ed0ce448304e85eee344adaca976e2f684645b9ef8273b73afc646",
-        "size": 24096688,
-        "url": "https://sourceforge.net/projects/predatoros/files/annibale/PredatorOS-1.0-apex-20261207-gms-annibale-delta.zip/download"
       }
     ],
     "type": "official",
