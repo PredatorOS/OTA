@@ -14,9 +14,9 @@
         "filename": "PredatorOS-1.0-apex-20261207-gms-annibale-delta.zip",
         "incremental_from": "1796652193",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:6324:2593516,payload.bin:6324:26225859,payload_properties.txt:26232241:155,apex_info.pb:3465:1735,care_map.pb:5247:1030,metadata:69:824,metadata.pb:961:2456",
-        "sha256": "f57102977c662dbcdfe2f16716e0aadf341559e3a78975759901078fceedc98f",
-        "size": 26235604,
+        "ota_property_files": "payload_metadata.bin:6324:2592652,payload.bin:6324:26148239,payload_properties.txt:26154621:155,apex_info.pb:3465:1735,care_map.pb:5247:1030,metadata:69:824,metadata.pb:961:2456",
+        "sha256": "bacba224e7d6cefcfd14a5fb442451320ea6dfaa5b4d35747b5c33c1633fa657",
+        "size": 26157984,
         "url": "https://sourceforge.net/projects/predatoros/files/annibale/PredatorOS-1.0-apex-20261207-gms-annibale-delta.zip/download"
       }
     ],
