@@ -1,0 +1,20 @@
+{
+  "annibale": {
+    "brand": "Xiaomi",
+    "name": "POCO F8 Pro / Redmi K90",
+    "soc": "Snapdragon 8 Elite",
+    "maintainer": "Victory Herawidatama",
+    "maintainer_url": "https://github.com/PredatorOS",
+    "status": "official",
+    "recovery": "AERA / Predator Recovery"
+  },
+  "zorn": {
+    "brand": "Xiaomi",
+    "name": "POCO F7 Pro / Redmi K80",
+    "soc": "Snapdragon 8 Gen 3",
+    "maintainer": "PredatorOS Team",
+    "maintainer_url": "https://github.com/PredatorOS",
+    "status": "official",
+    "recovery": "Predator Recovery"
+  }
+}
