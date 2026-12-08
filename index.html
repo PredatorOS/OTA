@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PredatorOS Apex — Precision Android 17 Custom ROM</title>
+  <meta name="description" content="PredatorOS 1.0 Apex — Clean, fast Android 17 custom ROM featuring PredatorWings, Predator DeX, smart Patch &amp; Full A/B VABC OTA updates, and monthly security patches." />
+  <meta name="theme-color" content="#0e1117" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="PredatorOS Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32,6 L48,22 L41,22 L32,13 L23,22 L16,22 Z M32,18 L38,32 L32,58 L26,32 Z M3,17 L25,27 L21,34 L7,26 Z M9,32 L24,38 L21,45 L12,40 Z M61,17 L39,27 L43,34 L57,26 Z M55,32 L40,38 L43,45 L52,40 Z"/></svg>
+        </span>
+        <span>PredatorOS</span>
+        <span class="brand-tag">Apex</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#devices">Devices</a>
+        <a href="#dex">Predator DeX</a>
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/PredatorOS" target="_blank" rel="noopener noreferrer">Source</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Switch light / dark theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="#devices" class="nav-cta">Download</a>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">PredatorOS 1.0 Apex · Android 17</div>
+            <h1>Precision Android 17, engineered to stay fast.</h1>
+            <p class="hero-lead">
+              A refined, wallpaper-adaptive AOSP distribution with PredatorWings customization, desktop-grade Predator DeX, and verified A/B streaming updates — choose compact incremental patches or full ROM images directly from your phone.
+            </p>
+            <div class="hero-actions">
+              <a href="#devices" class="btn btn-primary" id="hero-download-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>
+                Download for your device
+              </a>
+              <a href="#install" class="btn btn-secondary" id="hero-guide-btn">
+                Installation guide
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <figure class="hero-frame" style="margin:0">
+              <img src="assets/hero-device.jpg" alt="Flagship titanium smartphone running PredatorOS 1.0 Apex on Android 17" width="1200" height="900" fetchpriority="high" />
+              <figcaption class="hero-caption">
+                <span>PredatorOS 1.0 · Apex</span>
+                <span id="hero-caption-patch">Android 17 · Dec 2026 ASB</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="spec-rail" aria-label="Release Summary">
+          <div class="spec-cell">
+            <span class="spec-label">Current Release</span>
+            <span class="spec-value" id="stat-release">1.0 Apex</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-label">Android Base</span>
+            <span class="spec-value" id="stat-android">Android 17 (API 37)</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-label">Security Patch</span>
+            <span class="spec-value" id="stat-patch">Dec 2026</span>
+          </div>
+          <div class="spec-cell">
+            <span class="spec-label">Official Devices</span>
+            <span class="spec-value" id="stat-devices">2 Devices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Devices & Downloads -->
+    <section class="section" id="devices">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Official Releases</div>
+            <h2>Supported Devices</h2>
+            <p>Live build feed synchronized directly with <a href="https://github.com/PredatorOS/OTA" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px">PredatorOS/OTA</a>. Select your device to inspect SHA-256 checksums, release highlights, and choose between Full ROM or incremental Delta Patch packages.</p>
+          </div>
+          <div class="feed-status" id="feed-status" role="status" aria-live="polite">
+            <span class="status-dot loading" id="feed-dot"></span>
+            <span id="feed-label">Syncing PredatorOS/OTA…</span>
+          </div>
+        </div>
+
+        <div class="devices-toolbar">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" class="search-input" id="device-search" placeholder="Search model, codename, SoC, or maintainer…" autocomplete="off" aria-label="Search supported devices" />
+          </div>
+          <div class="brand-filters" id="brand-filters" role="group" aria-label="Filter by manufacturer"></div>
+        </div>
+
+        <div class="devices-layout">
+          <div class="device-list" id="device-list" role="listbox" aria-label="Device list"></div>
+          <article class="device-detail" id="device-detail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Predator DeX Showcase -->
+    <section class="section reveal" id="dex">
+      <div class="container">
+        <div class="dex-showcase">
+          <div class="dex-media">
+            <img src="assets/dex-showcase.jpg" alt="Smartphone connected via USB-C to an external monitor running Predator DeX desktop mode" width="1280" height="720" loading="lazy" />
+          </div>
+          <div class="dex-copy">
+            <div class="eyebrow">Desktop Continuity</div>
+            <h2>Predator DeX, ready over a single cable.</h2>
+            <p>
+              Plug your phone into any external monitor to launch a full desktop workstation without third-party hacks. Built natively into PredatorOS with window management, dock, and low-latency input.
+            </p>
+            <ul class="dex-points">
+              <li><span class="pt-idx">01</span><span>Freeform resizable app windows with snap layouts and keyboard shortcuts.</span></li>
+              <li><span class="pt-idx">02</span><span>Dedicated desktop dock, Launchpad drawer, and quick Control Centre.</span></li>
+              <li><span class="pt-idx">03</span><span>Use your phone display as a multi-touch trackpad while presenting or coding.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section reveal" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">System Architecture</div>
+            <h2>Designed with restraint, built for daily control.</h2>
+            <p>Every customization lives where you expect it, backed by Material 3 Expressive dynamic color and verified OTA engineering.</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <span class="feature-num">01</span>
+            <div>
+              <h3>PredatorWings Hub</h3>
+              <p>All system customizations consolidated in one calm workspace at the top of Settings, complete with a responsive Bubble Navigation Bar and zero clutter.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-num">02</span>
+            <div>
+              <h3>Smart Patch &amp; Full OTA Engine</h3>
+              <p>Virtual A/B compression (VABC) with streaming HTTP Range support. Switch seamlessly between compact ~25 MB incremental patches and complete full ROM packages inside System Updates.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-num">03</span>
+            <div>
+              <h3>Liquid Glass &amp; LunarisBar</h3>
+              <p>Refractive surface depth, COS experience options, and contextual Dynamic Island popups tuned for smooth high-refresh-rate panels.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-num">04</span>
+            <div>
+              <h3>Bento Settings &amp; Monet Theming</h3>
+              <p>Redesigned Material 3 Expressive Settings homepage, About Phone hardware dashboard, and System Updater adapting natively to your wallpaper in both light and dark modes.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-num">05</span>
+            <div>
+              <h3>TrickyStore &amp; Keybox Suite</h3>
+              <p>Import, inspect, validate, and export attestation keyboxes straight from PredatorWings to keep Play Integrity tooling clean and auditable.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <span class="feature-num">06</span>
+            <div>
+              <h3>Release-Key Signed &amp; Monthly ASB</h3>
+              <p>Official builds are signed inline with verified release keys and tracked against AOSP monthly security bulletins — with public SHA-256 checksums for every download.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation Guide -->
+    <section class="section reveal" id="install">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Flashing &amp; Updates</div>
+            <h2>Clean install or seamless OTA.</h2>
+            <p>Always back up personal data before your first clean flash. Once running PredatorOS Official, subsequent updates install directly on-device via System Updates.</p>
+          </div>
+        </div>
+
+        <div class="install-tabs" role="tablist" aria-label="Installation methods">
+          <button type="button" class="install-tab active" role="tab" aria-selected="true" data-install-tab="clean">Clean Flash (First Time)</button>
+          <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-tab="ota">On-Device OTA (Patch / Full)</button>
+          <button type="button" class="install-tab" role="tab" aria-selected="false" data-install-tab="sideload">Manual ADB Sideload</button>
+        </div>
+
+        <div class="install-panel active" id="panel-clean" role="tabpanel">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Unlock &amp; Boot Recovery</h3>
+            <p>Ensure your bootloader is unlocked and boot into your device's recommended recovery (e.g. AERA or Predator Recovery).</p>
+            <div class="code-snippet">adb reboot recovery<button type="button" class="copy-mini" data-copy="adb reboot recovery">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Wipe Data &amp; Flash Full ROM</h3>
+            <p>Perform a factory reset / format data if migrating from stock or another ROM, then sideload the Full ROM package.</p>
+            <div class="code-snippet">adb sideload PredatorOS-1.0-apex-*.zip<button type="button" class="copy-mini" data-copy="adb sideload PredatorOS-1.0-apex-*.zip">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Reboot into PredatorOS</h3>
+            <p>Once flashing reaches 100%, format data (if not done prior) and reboot to system. First boot takes ~1–2 minutes.</p>
+            <div class="code-snippet">adb reboot<button type="button" class="copy-mini" data-copy="adb reboot">Copy</button></div>
+          </div>
+        </div>
+
+        <div class="install-panel" id="panel-ota" role="tabpanel">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Open System Updates</h3>
+            <p>Navigate to <strong>Settings → System → System updates</strong> and tap <strong>Check for updates</strong>.</p>
+            <div class="code-snippet">Settings → System → System updates<button type="button" class="copy-mini" data-copy="Settings -> System -> System updates">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Choose Patch or Full</h3>
+            <p>Use the inline switcher on the update card to pick the compact <strong>Patch</strong> (~25 MB) or complete <strong>Full</strong> package, then tap <strong>Install</strong>.</p>
+            <div class="code-snippet">Patch (incremental)  |  Full OTA<button type="button" class="copy-mini" data-copy="Patch (incremental) | Full OTA">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Reboot When Ready</h3>
+            <p>Installation runs seamlessly in the background on the inactive A/B slot while you keep using your phone. Tap <strong>Reboot</strong> once prompted.</p>
+            <div class="code-snippet">A/B VABC Streaming · Zero Downtime<button type="button" class="copy-mini" data-copy="A/B VABC Streaming">Copy</button></div>
+          </div>
+        </div>
+
+        <div class="install-panel" id="panel-sideload" role="tabpanel">
+          <div class="step-card">
+            <span class="step-num">Step 01</span>
+            <h3>Verify Package SHA-256</h3>
+            <p>Always compare your downloaded zip checksum against the official SHA-256 shown on the device card above.</p>
+            <div class="code-snippet">sha256sum PredatorOS-1.0-apex-*.zip<button type="button" class="copy-mini" data-copy="sha256sum PredatorOS-1.0-apex-*.zip">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 02</span>
+            <h3>Enter Sideload Mode</h3>
+            <p>In recovery, choose <strong>Apply update → Apply from ADB</strong>, verify your device appears as <code>sideload</code>.</p>
+            <div class="code-snippet">adb devices<button type="button" class="copy-mini" data-copy="adb devices">Copy</button></div>
+          </div>
+          <div class="step-card">
+            <span class="step-num">Step 03</span>
+            <h3>Sideload &amp; Reboot</h3>
+            <p>For dirty upgrades over an existing PredatorOS build, no data wipe is required — sideload the Full ROM and reboot.</p>
+            <div class="code-snippet">adb sideload PredatorOS-1.0-apex-*.zip<button type="button" class="copy-mini" data-copy="adb sideload PredatorOS-1.0-apex-*.zip">Copy</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><path d="M32,6 L48,22 L41,22 L32,13 L23,22 L16,22 Z M32,18 L38,32 L32,58 L26,32 Z M3,17 L25,27 L21,34 L7,26 Z M9,32 L24,38 L21,45 L12,40 Z M61,17 L39,27 L43,34 L57,26 Z M55,32 L40,38 L43,45 L52,40 Z"/></svg>
+            </span>
+            <span>PredatorOS</span>
+            <span class="brand-tag">Apex</span>
+          </a>
+          <p>Independent open-source Android 17 distribution crafted for performance, clean aesthetics, and dependable A/B OTA updates.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="https://github.com/PredatorOS" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/PredatorOS/OTA" target="_blank" rel="noopener noreferrer">OTA Repository</a>
+          <a href="https://sourceforge.net/projects/predatoros/files/" target="_blank" rel="noopener noreferrer">SourceForge Mirrors</a>
+          <a href="https://github.com/PredatorOS/OTA/releases" target="_blank" rel="noopener noreferrer">Delta Releases</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 The PredatorOS Project · Apache-2.0 Licensed</span>
+        <span>Android is a trademark of Google LLC. Not affiliated with Xiaomi or Google.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
