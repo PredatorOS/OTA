@@ -63,6 +63,51 @@ const FALLBACK_DATA = {
         ],
       },
     ],
+    zorn: [
+      {
+        datetime: 1796795083,
+        type: "official",
+        version: "1.0",
+        files: [
+          {
+            filename: "PredatorOS-1.0-apex-20261209-0544-gms-zorn.zip",
+            os_patch_level: "2026-12-05",
+            os_sdk_level: 37,
+            sha256: "eca08aa6df1fadd4b242b4cc920b5675eb0d53011fa85d8b3323d9bd068157ae",
+            size: 3928051426,
+            url: "https://sourceforge.net/projects/predatoros/files/zorn/PredatorOS-1.0-apex-20261209-0544-gms-zorn.zip/download",
+          },
+        ],
+      },
+    ],
+  },
+  archives: {
+    annibale: [
+      {
+        datetime: 1796661457,
+        type: "official",
+        version: "1.0",
+        files: [
+          {
+            filename: "PredatorOS-1.0-apex-20261207-1637-gms-annibale.zip",
+            os_patch_level: "2026-12-05",
+            os_sdk_level: 37,
+            sha256: "a3bf665e3de4f8692b83aa6d0de731062960f43e7ba33368806615fe93d1b020",
+            size: 5130822967,
+            url: "https://sourceforge.net/projects/predatoros/files/annibale/PredatorOS-1.0-apex-20261207-1637-gms-annibale.zip/download",
+          },
+          {
+            filename: "PredatorOS-1.0-apex-20261207-1637-gms-annibale-delta.zip",
+            incremental_from: "1796660513",
+            os_patch_level: "2026-12-05",
+            os_sdk_level: 37,
+            sha256: "567799e5c363cc8a0481ef0022f07a184a1c0f992584ee49ce9c14dba631e48d",
+            size: 39596082,
+            url: "https://github.com/PredatorOS/OTA/releases/download/1.0/PredatorOS-1.0-apex-20261207-1637-gms-annibale-delta.zip",
+          },
+        ],
+      },
+    ],
   },
   defaultWhatsNew: {
     title: "What's new in PredatorOS",
@@ -152,6 +197,11 @@ function formatPatchLevel(patchStr) {
     day: "numeric",
     timeZone: "UTC",
   }).format(date);
+}
+
+function extractBuildTag(filename) {
+  const match = /(\d{8}(?:-\d{4})?)/.exec(String(filename || ""));
+  return match ? match[1] : "";
 }
 
 function sdkToAndroid(sdk) {
@@ -267,7 +317,32 @@ function initRevealAnimations() {
    OTA Data Assembly & Live Fetch
    ========================================================================== */
 
-function buildDeviceRecords(officialMap, metadataMap, feedsMap, whatsNewMap, defaultWhatsNew) {
+function normalizeReleaseEntry(entry) {
+  if (!entry || typeof entry !== "object") return null;
+  const files = Array.isArray(entry.files) ? entry.files : [];
+  const fullFile = files.find((f) => f && !f.incremental_from) || null;
+  const deltaFile = files.find((f) => f && Boolean(f.incremental_from)) || null;
+  const primary = fullFile || deltaFile;
+  return {
+    datetime: Number(entry.datetime) || 0,
+    version: entry.version || "1.0",
+    type: entry.type || "official",
+    fullFile,
+    deltaFile,
+    sdk: primary?.os_sdk_level || 37,
+    patchRaw: primary?.os_patch_level || "",
+    buildTag: extractBuildTag(primary?.filename || ""),
+  };
+}
+
+function buildDeviceRecords(
+  officialMap,
+  metadataMap,
+  feedsMap,
+  archivesMap,
+  whatsNewMap,
+  defaultWhatsNew
+) {
   const codenames = Array.from(
     new Set([...Object.keys(officialMap || {}), ...Object.keys(metadataMap || {})])
   );
@@ -276,11 +351,24 @@ function buildDeviceRecords(officialMap, metadataMap, feedsMap, whatsNewMap, def
     .map((codename) => {
       const meta = metadataMap?.[codename] || {};
       const feedList = Array.isArray(feedsMap?.[codename]) ? feedsMap[codename] : [];
-      const sortedFeed = [...feedList].sort((a, b) => (b.datetime || 0) - (a.datetime || 0));
-      const latest = sortedFeed[0] || null;
-      const files = latest?.files || [];
-      const fullFile = files.find((f) => !f.incremental_from) || null;
-      const deltaFile = files.find((f) => Boolean(f.incremental_from)) || null;
+      const archiveList = Array.isArray(archivesMap?.[codename]) ? archivesMap[codename] : [];
+
+      const seen = new Set();
+      const releases = [];
+      for (const raw of [...feedList, ...archiveList]) {
+        const norm = normalizeReleaseEntry(raw);
+        if (!norm || (!norm.fullFile && !norm.deltaFile)) continue;
+        const key = `${norm.datetime}::${norm.fullFile?.filename || norm.deltaFile?.filename || ""}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        releases.push(norm);
+      }
+      releases.sort((a, b) => b.datetime - a.datetime);
+
+      const latest = releases[0] || null;
+      const previousReleases = releases.slice(1);
+      const fullFile = latest?.fullFile || null;
+      const deltaFile = latest?.deltaFile || null;
       const fingerprints = officialMap?.[codename] || [];
       const whatsNew = whatsNewMap?.[codename] || defaultWhatsNew;
 
@@ -295,6 +383,7 @@ function buildDeviceRecords(officialMap, metadataMap, feedsMap, whatsNewMap, def
         status: meta.status || (fingerprints.length ? "official" : "community"),
         fingerprints,
         latest,
+        previousReleases,
         fullFile,
         deltaFile,
         whatsNew,
@@ -320,6 +409,7 @@ async function loadLiveOtaData() {
     FALLBACK_DATA.officialDevices,
     FALLBACK_DATA.metadata,
     FALLBACK_DATA.feeds,
+    FALLBACK_DATA.archives,
     {},
     FALLBACK_DATA.defaultWhatsNew
   );
@@ -339,15 +429,18 @@ async function loadLiveOtaData() {
     );
 
     const feedsMap = {};
+    const archivesMap = {};
     const whatsNewMap = {};
 
     await Promise.all(
       codenames.map(async (codename) => {
-        const [feed, wn] = await Promise.all([
+        const [feed, archive, wn] = await Promise.all([
           fetchJson(`${OTA_RAW_BASE}/${codename}.json`).catch(() => null),
+          fetchJson(`${OTA_RAW_BASE}/archive/${codename}.json`).catch(() => null),
           fetchJson(`${OTA_RAW_BASE}/whatsnew/${codename}.json`).catch(() => null),
         ]);
         if (feed) feedsMap[codename] = feed;
+        if (archive) archivesMap[codename] = archive;
         if (wn) whatsNewMap[codename] = wn;
       })
     );
@@ -356,6 +449,7 @@ async function loadLiveOtaData() {
       officialDevices,
       metadata,
       feedsMap,
+      archivesMap,
       whatsNewMap,
       defaultWhatsNew
     );
@@ -565,6 +659,76 @@ function renderDeviceDetail() {
         <a href="https://github.com/PredatorOS/OTA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Watch PredatorOS/OTA on GitHub</a>
       </div>`;
 
+  const sfBrowseUrl = `https://sourceforge.net/projects/predatoros/files/${encodeURIComponent(device.codename)}/`;
+  const archiveBlock = device.latest
+    ? `
+      <div class="archive-section">
+        <div class="archive-header">
+          <h4 class="sub-heading">Previous Builds${device.previousReleases.length ? ` (${device.previousReleases.length})` : ""}</h4>
+          <a href="${sfBrowseUrl}" target="_blank" rel="noopener noreferrer" class="archive-sf-link">
+            Browse all on SourceForge ↗
+          </a>
+        </div>
+        ${
+          device.previousReleases.length
+            ? `<div class="archive-list">
+                ${device.previousReleases
+                  .map((rel) => {
+                    const primary = rel.fullFile || rel.deltaFile;
+                    const sizeLabel = primary ? formatBytes(primary.size) : "—";
+                    return `
+                    <details class="archive-item">
+                      <summary class="archive-summary">
+                        <div class="archive-summary-main">
+                          <span class="archive-date">${escapeHtml(formatBuildDate(rel.datetime))}</span>
+                          ${rel.buildTag ? `<span class="archive-meta-pill">${escapeHtml(rel.buildTag)}</span>` : ""}
+                          <span class="archive-meta-pill">v${escapeHtml(rel.version)}</span>
+                          ${rel.patchRaw ? `<span class="archive-meta-pill">${escapeHtml(rel.patchRaw)}</span>` : ""}
+                          ${rel.deltaFile ? `<span class="archive-meta-pill accent">+ Patch</span>` : ""}
+                        </div>
+                        <div class="archive-summary-right">
+                          <span>${escapeHtml(sizeLabel)}</span>
+                          <svg class="archive-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                        </div>
+                      </summary>
+                      <div class="archive-body">
+                        ${primary ? `<div class="pkg-filename">${escapeHtml(primary.filename)}</div>` : ""}
+                        <div class="pkg-actions">
+                          ${
+                            rel.fullFile
+                              ? `<a href="${escapeHtml(rel.fullFile.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                  Download Full ROM (${formatBytes(rel.fullFile.size)})
+                                </a>`
+                              : ""
+                          }
+                          ${
+                            rel.deltaFile
+                              ? `<a href="${escapeHtml(rel.deltaFile.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                                  Download Patch (${formatBytes(rel.deltaFile.size)})
+                                </a>`
+                              : ""
+                          }
+                        </div>
+                        ${
+                          primary?.sha256
+                            ? `<div class="hash-row">
+                                <span class="hash-text" title="${escapeHtml(primary.sha256)}">SHA-256: ${escapeHtml(primary.sha256)}</span>
+                                <button type="button" class="copy-mini" data-copy="${escapeHtml(primary.sha256)}">Copy SHA-256</button>
+                              </div>`
+                            : ""
+                        }
+                      </div>
+                    </details>`;
+                  })
+                  .join("")}
+              </div>`
+            : `<div class="archive-empty">
+                <span>No earlier builds archived yet — previous releases will appear here automatically after the next update.</span>
+              </div>`
+        }
+      </div>`
+    : "";
+
   const highlights = device.whatsNew?.highlights || [];
   const highlightsBlock = highlights.length
     ? `
@@ -628,6 +792,7 @@ function renderDeviceDetail() {
     </div>
 
     ${packageBlock}
+    ${archiveBlock}
     ${highlightsBlock}
     ${verifyBlock}
   `;
