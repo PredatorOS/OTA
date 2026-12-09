@@ -3,6 +3,32 @@
     "datetime": 1796810538,
     "files": [
       {
+        "filename": "PredatorOS-1.0-apex-20261209-1110-gms-zorn.zip",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4989:257324,payload.bin:4989:3913874828,payload_properties.txt:3913879875:156,apex_info.pb:2323:1518,care_map.pb:3888:1054,metadata:69:684,metadata.pb:821:1454",
+        "sha256": "785ae00d9f7e62ba853827b5819291c9b65f56448aa17cd8221c14aedc6013c7",
+        "size": 3913883239,
+        "url": "https://sourceforge.net/projects/predatoros/files/zorn/PredatorOS-1.0-apex-20261209-1110-gms-zorn.zip/download",
+        "os_patch_level": "2026-12-05"
+      },
+      {
+        "filename": "PredatorOS-1.0-apex-20261209-1110-gms-zorn-delta.zip",
+        "incremental_from": "1796810538",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:6283:1352764,payload.bin:6283:14275434,payload_properties.txt:14281775:155,apex_info.pb:3393:1742,care_map.pb:5182:1054,metadata:69:794,metadata.pb:931:2414",
+        "sha256": "0e252b88b15005de0bc6eb58003fc4657cd068676291cce3626d29b1b08f1027",
+        "size": 14285138,
+        "url": "https://github.com/PredatorOS/OTA/releases/download/1.0/PredatorOS-1.0-apex-20261209-1110-gms-zorn-delta.zip",
+        "os_patch_level": "2026-12-05"
+      }
+    ],
+    "type": "official",
+    "version": "1.0"
+  },
+  {
+    "datetime": 1796810538,
+    "files": [
+      {
         "filename": "PredatorOS-1.0-apex-20261209-1002-gms-zorn.zip",
         "os_sdk_level": 37,
         "ota_property_files": "payload_metadata.bin:4989:257324,payload.bin:4989:3913874804,payload_properties.txt:3913879851:156,apex_info.pb:2323:1518,care_map.pb:3888:1054,metadata:69:684,metadata.pb:821:1454",
