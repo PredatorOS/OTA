@@ -1,0 +1,45 @@
+name: Update Source Changelog
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.json"
+      - "scripts/generate_source_changelog.py"
+  schedule:
+    # Refresh automatically every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source-changelog
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout OTA repository
+        uses: actions/checkout@v4
+
+      - name: Generate PredatorOS source changelog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANGELOG_TOKEN: ${{ secrets.CHANGELOG_TOKEN }}
+        run: python3 scripts/generate_source_changelog.py
+
+      - name: Commit and push updated changelog
+        run: |
+          if git diff --quiet -- changelogs/ && [ -z "$(git ls-files --others --exclude-standard changelogs/)" ]; then
+            echo "Changelog is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add changelogs/source_changelog.json changelogs/source_changelog.md
+          git commit -m "OTA: Auto-update PredatorOS source changelog [skip ci]"
+          git push
