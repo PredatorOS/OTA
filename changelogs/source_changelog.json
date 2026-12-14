@@ -1,8 +1,18 @@
 {
-  "generated_at": 1797261071,
+  "generated_at": 1797261223,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797261173,
+      "date": "2026-12-14",
+      "repo": "packages_apps_Updater",
+      "component": "System Updater",
+      "sha": "af3c212",
+      "title": "Updater: Add in-app PredatorOS source changelog viewer",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/af3c212039f40431b852d951c05f808f08a0acac"
+    },
     {
       "timestamp": 1797260354,
       "date": "2026-12-14",
@@ -42,26 +52,6 @@
       "title": "Settings: Add a toggle for High touch polling rate",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/20df3f1852961649110067d31b59ac0eecdeeb9b"
-    },
-    {
-      "timestamp": 1797257744,
-      "date": "2026-12-14",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "f3719bf",
-      "title": "PredatorWings: Expose customizations to Android Settings search",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
-      "timestamp": 1797257265,
-      "date": "2026-12-14",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "d5edfe2",
-      "title": "PredatorWings: Rename and invert IME space toggle to Hide IME space",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1797239122,
@@ -106,32 +96,12 @@
     {
       "timestamp": 1796872164,
       "date": "2026-12-10",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "d17ba51",
-      "title": "PredatorWings: Add Predator Backup rootless app and data backup studio",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
-      "timestamp": 1796872164,
-      "date": "2026-12-10",
       "repo": "android_frameworks_native",
       "component": "Frameworks Native",
       "sha": "53bcc71",
       "title": "installd: Add streaming app data backup and restore support",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/android_frameworks_native/commit/53bcc71cf1fc0c96b932c0b111bc55637eecade7"
-    },
-    {
-      "timestamp": 1796858376,
-      "date": "2026-12-09",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "a5d3713",
-      "title": "manifest: Update AOSP security patch tags to December 2026 (android-security-17.0.0_r4)",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1796857936,
@@ -164,16 +134,6 @@
       "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/e9dcb16ee1e40e2d3cbf2a14545edc03ee98909d"
     },
     {
-      "timestamp": 1796800827,
-      "date": "2026-12-09",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "3d631c4",
-      "title": "README: Document automatic archive/<device>.json build history",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
       "timestamp": 1796800822,
       "date": "2026-12-09",
       "repo": "android_vendor_aospa",
@@ -184,16 +144,6 @@
       "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/b08603e44d3b85ad0a59fd60707cc77a1430a5a4"
     },
     {
-      "timestamp": 1796798125,
-      "date": "2026-12-09",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "f7ba643",
-      "title": "README: Document automatic <device>.json commit in publish_ota.sh",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
       "timestamp": 1796798123,
       "date": "2026-12-09",
       "repo": "android_vendor_aospa",
@@ -202,16 +152,6 @@
       "title": "build: Auto-commit <device>.json to PredatorOS/OTA in publish_ota.sh",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/4271e922caadc63ada5eeabdc11251592e0682c2"
-    },
-    {
-      "timestamp": 1796774694,
-      "date": "2026-12-09",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "2f8adcf",
-      "title": "README: Document automated --delta auto build and publish_ota.sh workflow",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1796743021,
@@ -504,16 +444,6 @@
       "url": "https://github.com/PredatorOS/vendor_aospa-priv_keys-template/commit/8d50a5e4582f11644722b9843116ca1da80973c7"
     },
     {
-      "timestamp": 1796530380,
-      "date": "2026-12-06",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "563be03",
-      "title": "README: Document vendor/aospa-priv/keys release-keys signing setup",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
       "timestamp": 1796530165,
       "date": "2026-12-06",
       "repo": "vendor_aospa-priv_keys-template",
@@ -522,16 +452,6 @@
       "title": "keys: Add PredatorOS signing keys template (vendor/aospa-priv/keys)",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/vendor_aospa-priv_keys-template/commit/ec559400c9321c5e606f66caf3abf68d7ed75cbc"
-    },
-    {
-      "timestamp": 1796529930,
-      "date": "2026-12-06",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "2f0782d",
-      "title": "manifest: Add vendor/aospa-priv/keys template and switch GMS to smgreborn",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1796525541,
@@ -572,16 +492,6 @@
       "title": "aospa: Set PredatorOS Apex 1.0 dark steel default wallpaper (phone & tablet)",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/50af9d745d89db1e396e4f2a6d75ed4b7be116bd"
-    },
-    {
-      "timestamp": 1796495886,
-      "date": "2026-12-05",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "fed1e53",
-      "title": "PredatorWings: Redesign into PredatorOS Bento Command Hub & Top Category Rail",
-      "author": "Antigravity",
-      "url": ""
     },
     {
       "timestamp": 1796464120,
@@ -664,16 +574,6 @@
       "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/2d350bf43c2a727e8a3e081d4cc8bf80cddfadbc"
     },
     {
-      "timestamp": 1796356975,
-      "date": "2026-12-04",
-      "repo": "packages_apps_PredatorSetupWizard",
-      "component": "Setup Wizard",
-      "sha": "b125189",
-      "title": "PredatorSetupWizard: Replace Penguin/Lineage logos with PredatorOS Apex branding",
-      "author": "Feel Project Alone",
-      "url": ""
-    },
-    {
       "timestamp": 1796354059,
       "date": "2026-12-04",
       "repo": "packages_apps_Settings",
@@ -724,16 +624,6 @@
       "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/8c8433f4bd42254f79264a5ad4d2032704d2b18a"
     },
     {
-      "timestamp": 1796341994,
-      "date": "2026-12-03",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "df487d3",
-      "title": "manifest: Point all 71 custom repositories directly to PredatorOS org",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
       "timestamp": 1796341789,
       "date": "2026-12-03",
       "repo": "packages_inputmethods_LatinIME",
@@ -752,26 +642,6 @@
       "title": "Settings: Rebrand to PredatorOS with NuswantaraOS Bento homepage, About Phone spec dashboard, and PredatorWings integration",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/a1b3f5289db4038b6b5d394afd4f54091a36c9e9"
-    },
-    {
-      "timestamp": 1796338501,
-      "date": "2026-12-03",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "c45c264",
-      "title": "PredatorWings: Rebrand from PenguinLaboratory with Wings Bubble Nav Bar, colorful category cards, and About PredatorOS",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
-      "timestamp": 1796338240,
-      "date": "2026-12-03",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "51ec48b",
-      "title": "PredatorSystemUI: Rebrand module, package, and Dagger components from PenguinSystemUI",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1796338240,
@@ -794,26 +664,6 @@
       "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/7ad23b324c0c4d15f98b61f2b043515ddf459c45"
     },
     {
-      "timestamp": 1796338158,
-      "date": "2026-12-03",
-      "repo": "packages_apps_PredatorSetupWizard",
-      "component": "Setup Wizard",
-      "sha": "ee7cf09",
-      "title": "PredatorSetupWizard: Rebrand from PenguinSetupWizard to PredatorOS 1.0 (Apex)",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
-      "timestamp": 1796338089,
-      "date": "2026-12-03",
-      "repo": "packages_apps_PredatorDex",
-      "component": "Predator DeX",
-      "sha": "1bdc2f5",
-      "title": "PredatorDex: Rebrand from PenguinDex to PredatorDex",
-      "author": "Victory Herawidatama",
-      "url": ""
-    },
-    {
       "timestamp": 1796338089,
       "date": "2026-12-03",
       "repo": "packages_apps_Launcher3",
@@ -832,16 +682,6 @@
       "title": "Dialer: Rebrand to PredatorOS Dialer (com.predator.dialer)",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/packages_apps_Dialer/commit/9077facf29bb6e9baf1e0b19969de190739bc44c"
-    },
-    {
-      "timestamp": 1796338004,
-      "date": "2026-12-03",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "ee5f14a",
-      "title": "manifest: Rebrand to PredatorOS 1.0 (Apex) and track PredatorOS forks",
-      "author": "Victory Herawidatama",
-      "url": ""
     },
     {
       "timestamp": 1796338004,
@@ -1074,16 +914,6 @@
       "url": "https://github.com/PredatorOS/frameworks_av/commit/2aea1a8c6453e3c2223bc81d531540591261572e"
     },
     {
-      "timestamp": 1796120286,
-      "date": "2026-12-01",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "09a0d9b",
-      "title": "manifest: Merge LA.QSSI.17.0.r1-13000-qssi.0",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
       "timestamp": 1796118415,
       "date": "2026-12-01",
       "repo": "packages_modules_Bluetooth",
@@ -1224,26 +1054,6 @@
       "url": "https://github.com/PredatorOS/frameworks_libs_systemui/commit/e57d0de20bebe625b36c1d877568680d46308c3e"
     },
     {
-      "timestamp": 1796086024,
-      "date": "2026-12-01",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "b62ee55",
-      "title": "PenguinLaboratory: Add the Lunaris status bar, notification and lock screen options",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796085817,
-      "date": "2026-12-01",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "999326c",
-      "title": "SystemUI: Add lock screen media player styles",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
       "timestamp": 1796085647,
       "date": "2026-12-01",
       "repo": "packages_apps_Launcher3",
@@ -1304,66 +1114,6 @@
       "url": "https://github.com/PredatorOS/bionic/commit/694dcd401126da40094e9bebd1ab6327cf2b05ce"
     },
     {
-      "timestamp": 1796025368,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "16291f4",
-      "title": "SystemUI: LunarisBar: Slow the original morph close and follow the speed setting",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796023680,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "7de8ea7",
-      "title": "SystemUI: LunarisBar: Fade the card blur in every popup motion",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796021810,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "d0dfbc3",
-      "title": "SystemUI: LunarisBar: Fade the card blur with the ColorOS motion and share card placement",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796021042,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "5c04ae0",
-      "title": "SystemUI: LunarisBar: Fade the network traffic meter and fold lyrics with the card",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796019667,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "466aaf4",
-      "title": "SystemUI: LunarisBar: Fix the trailing app icon, chip width and popup blur",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796018695,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "9617dfa",
-      "title": "SystemUI: LunarisBar: Widen the chip with the width scale",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
       "timestamp": 1796017911,
       "date": "2026-11-30",
       "repo": "packages_apps_Settings",
@@ -1372,16 +1122,6 @@
       "title": "Settings: Add Lunaris Bar settings",
       "author": "Ghosuto",
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/6884c8e46b707a68431bdfa4928b11b41c651058"
-    },
-    {
-      "timestamp": 1796015456,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "c02672a",
-      "title": "SystemUI: Add Lunaris Bar as a second Dynamic Island",
-      "author": "Ghosuto",
-      "url": ""
     },
     {
       "timestamp": 1796012339,
@@ -1394,16 +1134,6 @@
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/85bbccbca7f746ca3e59f2bdc8c6900156907f76"
     },
     {
-      "timestamp": 1796012339,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "662d391",
-      "title": "DynamicIsland: Use the Lunaris media seekbar styles",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
       "timestamp": 1796011284,
       "date": "2026-11-30",
       "repo": "packages_apps_Settings",
@@ -1412,36 +1142,6 @@
       "title": "Settings: DynamicIsland: Add a ColorOS glass cards switch",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/de55054be26d39c0a832a5003b1ee9c2e2bf486d"
-    },
-    {
-      "timestamp": 1796011283,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "5c3953b",
-      "title": "DynamicIsland: Give the ColorOS glass cards their own switch",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796009174,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "ea676d6",
-      "title": "SystemUI: DynamicIsland: Keep the redesigned media card dark",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1796008522,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "732be4d",
-      "title": "QS: Keep Penguin tiles whole while the panels switch",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1796006525,
@@ -1494,46 +1194,6 @@
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/7899ca9bf551d04cb29b6090ae200f9a5bbab57d"
     },
     {
-      "timestamp": 1796004959,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "df44307",
-      "title": "SystemUI: DynamicIsland: Allow cards over the cutout and adjust their padding [1/2]",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
-      "timestamp": 1796004959,
-      "date": "2026-11-30",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "318905c",
-      "title": "SystemUI: DynamicIsland: Add redesigned expanded media controls [1/2]",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
-      "timestamp": 1795969708,
-      "date": "2026-11-29",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "d63dee9",
-      "title": "PenguinLaboratory: Drop the voice isolation switch",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795969708,
-      "date": "2026-11-29",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "042e8a4",
-      "title": "QS: Keep tiles whole while the panels switch",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
       "timestamp": 1795950083,
       "date": "2026-11-29",
       "repo": "frameworks_av",
@@ -1542,36 +1202,6 @@
       "title": "Effects: Do not allow SW dolby effect to be supsended",
       "author": "Ghosuto",
       "url": "https://github.com/PredatorOS/frameworks_av/commit/8ed0e1fad5fd45364840292416d4c8cf8c07cdac"
-    },
-    {
-      "timestamp": 1795948938,
-      "date": "2026-11-29",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "53fb4c0",
-      "title": "PenguinLaboratory: Add hybrid rendering, voice isolation and shade blur",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795948938,
-      "date": "2026-11-29",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "a00abde",
-      "title": "PenguinSystemUI: Use Lunaris' shade switch and trim QS styles",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
-      "timestamp": 1795948938,
-      "date": "2026-11-29",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "9a8f9c8",
-      "title": "PenguinSystemUI: Tune the dynamic island",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1795891747,
@@ -1664,26 +1294,6 @@
       "url": "https://github.com/PredatorOS/art/commit/509fbbdd1956c5745520d737d0c13f7da0e692ae"
     },
     {
-      "timestamp": 1795887587,
-      "date": "2026-11-28",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "4080533",
-      "title": "PenguinLaboratory: Offer the Lunaris Quick Settings style",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795887586,
-      "date": "2026-11-28",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "5055cea",
-      "title": "QS: Add the Lunaris panel style with its row motion",
-      "author": "Ghosuto",
-      "url": ""
-    },
-    {
       "timestamp": 1795879576,
       "date": "2026-11-28",
       "repo": "build_soong",
@@ -1702,16 +1312,6 @@
       "title": "Updater: Install incremental OTAs that match the running build",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/e7f4df35fc60f032b974f528fd671d158c49faf6"
-    },
-    {
-      "timestamp": 1795876829,
-      "date": "2026-11-28",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "00ffbdc",
-      "title": "PenguinLaboratory: Link app optimization from the System tab",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1795876557,
@@ -1886,16 +1486,6 @@
     {
       "timestamp": 1795845156,
       "date": "2026-11-28",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "b37253a",
-      "title": "PenguinSystemUI: Keep the island clear of every status bar end icon",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795845156,
-      "date": "2026-11-28",
       "repo": "packages_apps_Launcher3",
       "component": "Launcher",
       "sha": "f5ef688",
@@ -1932,16 +1522,6 @@
       "title": "Settings: Tint the homepage search glass with the theme surface colour",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/0688525928276599dbf641030a8d8da22cb4fb9a"
-    },
-    {
-      "timestamp": 1795839494,
-      "date": "2026-11-28",
-      "repo": "packages_apps_PredatorWings",
-      "component": "PredatorWings",
-      "sha": "0bc611f",
-      "title": "PenguinLaboratory: Keep the title and tab bars out of long screenshots",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1795839493,
@@ -1992,16 +1572,6 @@
       "title": "Launcher3: Replay a taskbar stash animation that a racing transition dropped",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/9dada23291c34aac24108ffaf456153c3dee6f8c"
-    },
-    {
-      "timestamp": 1795507918,
-      "date": "2026-11-24",
-      "repo": "packages_apps_PredatorSystemUI",
-      "component": "SystemUI",
-      "sha": "22e67b0",
-      "title": "Lock screen: Keep the media card above the notifications it rests on",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1795498881,
@@ -2304,16 +1874,6 @@
       "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/734fada21dfa0fc68716d1e4005fb34b1d4aa145"
     },
     {
-      "timestamp": 1795352250,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "1d8aef0",
-      "title": "manifest: Track our android_vendor_addons fork",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
       "timestamp": 1795352173,
       "date": "2026-11-22",
       "repo": "android_vendor_addons",
@@ -2322,26 +1882,6 @@
       "title": "UdfpsIcons: Drop the crDroid logo icon",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/android_vendor_addons/commit/9db27ccbfd962c1a4526759d758a80b699bc1734"
-    },
-    {
-      "timestamp": 1795316637,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "06a4585",
-      "title": "manifest: Track android-security-17.0.0_r3",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795316636,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "768408f",
-      "title": "manifest: Merge LA.QSSI.17.0.r1-12500-qssi.0",
-      "author": "Saikiran",
-      "url": ""
     },
     {
       "timestamp": 1795316603,
@@ -2502,6 +2042,466 @@
       "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Connectivity into celerity",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_modules_Connectivity/commit/36006765f64394e6ba9b6853f2f8fb8d62ffe8be"
+    },
+    {
+      "timestamp": 1795316411,
+      "date": "2026-11-22",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "7b77012",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/apps/Settings into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/7b77012243f166cf5b380c513f956d3b325a3b1a"
+    },
+    {
+      "timestamp": 1795316402,
+      "date": "2026-11-22",
+      "repo": "hardware_interfaces",
+      "component": "hardware interfaces",
+      "sha": "6af5ce3",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/hardware/interfaces into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/hardware_interfaces/commit/6af5ce37f694019837960956ec2084771319754d"
+    },
+    {
+      "timestamp": 1795316395,
+      "date": "2026-11-22",
+      "repo": "android_frameworks_native",
+      "component": "Frameworks Native",
+      "sha": "ad8b9bc",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/frameworks/native into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_frameworks_native/commit/ad8b9bcec9a46df0bd43266eddc1693de93a297d"
+    },
+    {
+      "timestamp": 1795315666,
+      "date": "2026-11-22",
+      "repo": "build_make",
+      "component": "Build System",
+      "sha": "3453f5c",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/build_repo into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/build_make/commit/3453f5ce4729b3b5638cb03a14d4d3abc59a0bb9"
+    },
+    {
+      "timestamp": 1795315123,
+      "date": "2026-11-22",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "2b72ce5",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/frameworks/av into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/2b72ce51fca46dedd73e0aac37afe3d8a34001b4"
+    },
+    {
+      "timestamp": 1795315117,
+      "date": "2026-11-22",
+      "repo": "external_wpa_supplicant_8",
+      "component": "external wpa supplicant 8",
+      "sha": "0d0f396",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/external/wpa_supplicant_8 into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/external_wpa_supplicant_8/commit/0d0f396af86008ecf468436e12a04ee0dbfc4c5b"
+    },
+    {
+      "timestamp": 1795315109,
+      "date": "2026-11-22",
+      "repo": "android_build_release",
+      "component": "Release Config",
+      "sha": "a1aa949",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/build/release into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_build_release/commit/a1aa9495776b0f3530d048785572a01c6aec571f"
+    },
+    {
+      "timestamp": 1795315107,
+      "date": "2026-11-22",
+      "repo": "bionic",
+      "component": "Bionic",
+      "sha": "1740a5f",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/bionic into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/bionic/commit/1740a5f1dd7da96e4828cedaa65ec5f4ad729de3"
+    },
+    {
+      "timestamp": 1795315102,
+      "date": "2026-11-22",
+      "repo": "art",
+      "component": "art",
+      "sha": "1e5e7f9",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/art into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/art/commit/1e5e7f9a625d2c92b11a44c7be00ac30362cb666"
+    },
+    {
+      "timestamp": 1795262750,
+      "date": "2026-11-21",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "3d18b29",
+      "title": "Settings: Grey out double tap to wake while a screen-off tap is on",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/3d18b291443851bd3ba5966209eb7f00b90134ba"
+    },
+    {
+      "timestamp": 1795262747,
+      "date": "2026-11-21",
+      "repo": "android_frameworks_native",
+      "component": "Frameworks Native",
+      "sha": "9524b08",
+      "title": "dumpstate: Include the flight recorder logs",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_frameworks_native/commit/9524b08ba8904acc47801d24a9932abd6c41335b"
+    },
+    {
+      "timestamp": 1795028777,
+      "date": "2026-11-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "90a8d5e",
+      "title": "Settings: Improve Obscura configuration controls",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/90a8d5e97794156f26f65a2be6c56ffd04257c89"
+    },
+    {
+      "timestamp": 1795028777,
+      "date": "2026-11-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "807069a",
+      "title": "Settings: Allow Obscura links from Laboratory",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/807069ac5830ac768efc5e75294709899bee3a4d"
+    },
+    {
+      "timestamp": 1795028777,
+      "date": "2026-11-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "63ce761",
+      "title": "Settings: Remove duplicate Obscura resource entries",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/63ce76197cf861aa827ab948ae7f5dd3cf80eb07"
+    },
+    {
+      "timestamp": 1795028777,
+      "date": "2026-11-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "1950140",
+      "title": "Settings: Harden Obscura saves and move its entry to Laboratory",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/195014005de1c95e7921eb4c803d4e2b732f11a7"
+    },
+    {
+      "timestamp": 1795028760,
+      "date": "2026-11-18",
+      "repo": "system_security",
+      "component": "Security",
+      "sha": "55ed8cd",
+      "title": "keystore2: Guard attestation compatibility chain handling",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/system_security/commit/55ed8cd323ec3cc1b776ad0411326c42725f6bdf"
+    },
+    {
+      "timestamp": 1795028760,
+      "date": "2026-11-18",
+      "repo": "bionic",
+      "component": "Bionic",
+      "sha": "f00ddcc",
+      "title": "libc: Add tests for file substitution and property hiding",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/bionic/commit/f00ddcc4fe97ae19dceb7ac51d7fea1f7ddd139f"
+    },
+    {
+      "timestamp": 1795028760,
+      "date": "2026-11-18",
+      "repo": "bionic",
+      "component": "Bionic",
+      "sha": "e1bb148",
+      "title": "libc: Preserve non-partition mount options",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/bionic/commit/e1bb148b2047333a5d8c41410a16b62d88992bbf"
+    },
+    {
+      "timestamp": 1795028760,
+      "date": "2026-11-18",
+      "repo": "bionic",
+      "component": "Bionic",
+      "sha": "ccfd10a",
+      "title": "libc: Apply property hiding consistently",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/bionic/commit/ccfd10aa84c1b7c7f11342aed04a92512d74f528"
+    },
+    {
+      "timestamp": 1795028759,
+      "date": "2026-11-18",
+      "repo": "bionic",
+      "component": "Bionic",
+      "sha": "d3443d2",
+      "title": "libc: Fix native file substitution semantics",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/bionic/commit/d3443d28588eaed0c154c05053d8aedb3120d139"
+    },
+    {
+      "timestamp": 1794992795,
+      "date": "2026-11-18",
+      "repo": "android_frameworks_native",
+      "component": "Frameworks Native",
+      "sha": "25fe761",
+      "title": "surfaceflinger: Don't cache content fps when perf HAL is not ready",
+      "author": "BOREDDY MAHIDHAR",
+      "url": "https://github.com/PredatorOS/android_frameworks_native/commit/25fe7610e2363cf5944b70081a2c98e4ccdc67a4"
+    },
+    {
+      "timestamp": 1794933552,
+      "date": "2026-11-17",
+      "repo": "android_frameworks_native",
+      "component": "Frameworks Native",
+      "sha": "b4934f1",
+      "title": "renderengine: Use a denser frost for Liquid Glass notification cards",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_frameworks_native/commit/b4934f1856137ffe86214681c72e896ca442166f"
+    },
+    {
+      "timestamp": 1794920992,
+      "date": "2026-11-17",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "c586bec",
+      "title": "Settings: Implement Obscura v2",
+      "author": "kenway214",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/c586bec68ea27011439b98fc943f280a747170c6"
+    },
+    {
+      "timestamp": 1794920942,
+      "date": "2026-11-17",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "e0feb3f",
+      "title": "Settings: Add launch button for hidden apps in Obscura settings",
+      "author": "kenway214",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/e0feb3ff656510fc31751573ccff088be232e27f"
+    },
+    {
+      "timestamp": 1794920879,
+      "date": "2026-11-17",
+      "repo": "android_frameworks_native",
+      "component": "Frameworks Native",
+      "sha": "c2130cc",
+      "title": "renderengine: Reshape Dolby Vision layers in client composition",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_frameworks_native/commit/c2130cc2c9e45b80e668789498e5cf331b8a514a"
+    },
+    {
+      "timestamp": 1794920025,
+      "date": "2026-11-17",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "703a626",
+      "title": "codec2: Match the ComponentStore layout of prebuilt vendor services",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/703a626291a431921cc4e21b64bbbcfd9fda0b0d"
+    },
+    {
+      "timestamp": 1794763603,
+      "date": "2026-11-15",
+      "repo": "android_vendor_google_pixel",
+      "component": "vendor google pixel",
+      "sha": "5dda368",
+      "title": "pixel: Update blobs from grizzly CP4A.261105.040.D1",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_vendor_google_pixel/commit/5dda36865d4e938dd9874e95499fb4907574931f"
+    },
+    {
+      "timestamp": 1794762726,
+      "date": "2026-11-15",
+      "repo": "android_external_jemalloc-new",
+      "component": "external jemalloc-new",
+      "sha": "cc59f26",
+      "title": "Merge tag 'LA.QSSI.17.0.r1-12400-qssi.0' of https://git.codelinaro.org/clo/la/platform/external/jemalloc_new into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_external_jemalloc-new/commit/cc59f2607a4207979f62eb5740fa0f0e9c7946d3"
+    },
+    {
+      "timestamp": 1794762505,
+      "date": "2026-11-15",
+      "repo": "android_vendor_qcom-opensource_usb",
+      "component": "vendor qcom-opensource usb",
+      "sha": "61f358a",
+      "title": "Merge tag 'LA.VENDOR.15.4.0.r1-21400-pakala.0' of https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/usb into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_vendor_qcom-opensource_usb/commit/61f358a69c0e7386b8c18cc366420d13a7f1b61a"
+    },
+    {
+      "timestamp": 1794762466,
+      "date": "2026-11-15",
+      "repo": "android_hardware_qcom_thermal",
+      "component": "hardware qcom thermal",
+      "sha": "607518e",
+      "title": "Merge tag 'LA.VENDOR.15.4.0.r1-21400-pakala.0' of https://git.codelinaro.org/clo/la/platform/hardware/qcom/thermal into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_hardware_qcom_thermal/commit/607518ed99469b1f399a7823d58c724ab717082a"
+    },
+    {
+      "timestamp": 1794762366,
+      "date": "2026-11-15",
+      "repo": "device_qcom_sepolicy_vndr",
+      "component": "device qcom sepolicy vndr",
+      "sha": "5e68ee5",
+      "title": "Merge tag 'LA.VENDOR.15.4.0.r1-21400-pakala.0' of https://git.codelinaro.org/clo/la/device/qcom/sepolicy_vndr into celerity",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/device_qcom_sepolicy_vndr/commit/5e68ee556c034e5f4029e86077e0b3651aa0ce59"
+    },
+    {
+      "timestamp": 1794760981,
+      "date": "2026-11-15",
+      "repo": "android_vendor_google_pixel",
+      "component": "vendor google pixel",
+      "sha": "fd0047e",
+      "title": "PixelFrameworksOverlay: Drop power button overrides",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/android_vendor_google_pixel/commit/fd0047e907bcff3eee791c87c95fe03d2d76342a"
+    },
+    {
+      "timestamp": 1794667147,
+      "date": "2026-11-14",
+      "repo": "device_qcom_common",
+      "component": "device qcom common",
+      "sha": "499c4e1",
+      "title": "telephony: Let devices set their own subsystem restart level",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/device_qcom_common/commit/499c4e14306260ecae8b359cba192d0d0cb7178c"
+    },
+    {
+      "timestamp": 1794543792,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "e30a2a3",
+      "title": "audiopolicy: Report whether the spatializer output is open",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/e30a2a3b93f0283becca9256e6f4cdbe9543dbca"
+    },
+    {
+      "timestamp": 1794543792,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "4085673",
+      "title": "CCodec: Let Dolby decoders render when nothing else will",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/408567345b2e615137fe387ae48ebb0a9b6aec3e"
+    },
+    {
+      "timestamp": 1794543697,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "318c639",
+      "title": "Fix unbounded recursion in MPEG4Source::parseChunk",
+      "author": "Venkatarama Avadhani",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/318c63913fec731fac2a51915b2ce44bb9ad2018"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "ff57bfb",
+      "title": "Codec2: ensure dummy work has a non-empty worklet",
+      "author": "mxl9236",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/ff57bfb052039a8d2ebf8407fe47d6cb2bf96e0c"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "e2165db",
+      "title": "CCodecBufferChannel: avoid API_SAME_INPUT_BUFFER for thumbnail sessions",
+      "author": "Suprith",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/e2165db7dfe11bb77c9b1bb447d32ef96a7cf14b"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "bef35cb",
+      "title": "FrameDecoder: Add checks for parameters from format.",
+      "author": "Songyue Han",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/bef35cb03376afc992240133dad77327f2362437"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "bae3e1b",
+      "title": "Fix stack buffer overflow in LWOmxNode::getParameter and getConfig",
+      "author": "Wonsik Kim",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/bae3e1bd0b1a13a13ae0eb7bfbc0ee740d2287b5"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "a95ef96",
+      "title": "Fix heap OOB read in C2SoftApvDec",
+      "author": "Fyodor Kyslov",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/a95ef9633805ae1aa95fb14b941785b4ab40eb1a"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "a5ee8bb",
+      "title": "MediaCodec: Improve mediacrypto async priorty",
+      "author": "shipeng.sun",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/a5ee8bbaa17b7311eecbb3c60996fbb5e53bc70a"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "9fe0b75",
+      "title": "media: map the standard profile/level for c2 params config for vp8 codec.",
+      "author": "Rahul Ratneshwar Mandal",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/9fe0b754f89b59e9ec5895a21bed4d38e147ee7d"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "86496a2",
+      "title": "Fix heap out-of-bounds write in MatroskaSource::read",
+      "author": "Venkatarama Avadhani",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/86496a20bd51a5ee8dc0dcfd7324958be31d0cd3"
+    },
+    {
+      "timestamp": 1794543687,
+      "date": "2026-11-13",
+      "repo": "frameworks_av",
+      "component": "Media & Audio",
+      "sha": "75f1ada",
+      "title": "MediaCodec: restore surface generation after reconnect",
+      "author": "johnmart19",
+      "url": "https://github.com/PredatorOS/frameworks_av/commit/75f1ada4010f949f63001c1fa2a496d893ea8b19"
+    },
+    {
+      "timestamp": 1794457063,
+      "date": "2026-11-12",
+      "repo": "system_sepolicy",
+      "component": "SEPolicy",
+      "sha": "a0fddab",
+      "title": "Add ro.audio.spatializer_channel_count_param",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/system_sepolicy/commit/a0fddabfecfa89d08c60f4ef8ca3940ba73e5c29"
     }
   ]
 }
