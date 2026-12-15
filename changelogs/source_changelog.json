@@ -1,8 +1,28 @@
 {
-  "generated_at": 1797263700,
+  "generated_at": 1797349316,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797347575,
+      "date": "2026-12-15",
+      "repo": "packages_apps_Updater",
+      "component": "System Updater",
+      "sha": "daa9831",
+      "title": "Updater: Fix clipped/missing action buttons and polish System Update UI",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/daa98313cee49c5e793bbbcc4ca7fbc023609190"
+    },
+    {
+      "timestamp": 1797347080,
+      "date": "2026-12-15",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "9b9625e",
+      "title": "Settings: Round About Phone RAM to standard marketed size",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/9b9625e20e4e6c903475b1dd3276be7104121f69"
+    },
     {
       "timestamp": 1797262272,
       "date": "2026-12-14",
@@ -2482,26 +2502,6 @@
       "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Wifi into celerity",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_modules_Wifi/commit/38a432dade9c84ebd2dad7cd6191f615204d46ab"
-    },
-    {
-      "timestamp": 1795316421,
-      "date": "2026-11-22",
-      "repo": "packages_modules_Uwb",
-      "component": "Uwb",
-      "sha": "e7de7ee",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Uwb into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_modules_Uwb/commit/e7de7eed7e176b9de43fc919c884fc8b16f6dc25"
-    },
-    {
-      "timestamp": 1795316418,
-      "date": "2026-11-22",
-      "repo": "packages_modules_Telephony",
-      "component": "Telephony",
-      "sha": "241a3d3",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Telephony into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_modules_Telephony/commit/241a3d3ecc8e94f852888c5656c106d9a744bd0d"
     }
   ]
 }

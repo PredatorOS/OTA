@@ -1,6 +1,11 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-14 15:55 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-15 15:41 UTC
+
+## 2026-12-15
+
+- **[System Updater]** Updater: Fix clipped/missing action buttons and polish System Update UI ([`daa9831`](https://github.com/PredatorOS/packages_apps_Updater/commit/daa98313cee49c5e793bbbcc4ca7fbc023609190) — Victory Herawidatama)
+- **[Settings]** Settings: Round About Phone RAM to standard marketed size ([`9b9625e`](https://github.com/PredatorOS/packages_apps_Settings/commit/9b9625e20e4e6c903475b1dd3276be7104121f69) — Victory Herawidatama)
 
 ## 2026-12-14
 
@@ -306,5 +311,3 @@
 - **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity ([`3f2dc5e`](https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72) — Saikiran)
 - **[Telecomm]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telecomm into celerity ([`6602e49`](https://github.com/PredatorOS/packages_services_Telecomm/commit/6602e4929bb89e859aad5d70ea4b067f09969758) — Saikiran)
 - **[Wifi]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Wifi into celerity ([`38a432d`](https://github.com/PredatorOS/packages_modules_Wifi/commit/38a432dade9c84ebd2dad7cd6191f615204d46ab) — Saikiran)
-- **[Uwb]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Uwb into celerity ([`e7de7ee`](https://github.com/PredatorOS/packages_modules_Uwb/commit/e7de7eed7e176b9de43fc919c884fc8b16f6dc25) — Saikiran)
-- **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Telephony into celerity ([`241a3d3`](https://github.com/PredatorOS/packages_modules_Telephony/commit/241a3d3ecc8e94f852888c5656c106d9a744bd0d) — Saikiran)
