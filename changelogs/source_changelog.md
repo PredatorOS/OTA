@@ -1,9 +1,11 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-15 15:41 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-16 00:07 UTC
 
 ## 2026-12-15
 
+- **[Vendor]** pineapple: Track FPA-Development/android_hardware_qcom_display (celerity-8650) ([`f858dc6`](https://github.com/PredatorOS/android_vendor_aospa/commit/f858dc678a2d27ef3edbc39287cc2a29fa2b7881) — Victory Herawidatama)
+- **[System Updater]** Updater: Fix automatic OTA notifications and add flexible check intervals ([`9e68eb8`](https://github.com/PredatorOS/packages_apps_Updater/commit/9e68eb82431d5538409346b3e43806393b7b00a6) — Victory Herawidatama)
 - **[System Updater]** Updater: Fix clipped/missing action buttons and polish System Update UI ([`daa9831`](https://github.com/PredatorOS/packages_apps_Updater/commit/daa98313cee49c5e793bbbcc4ca7fbc023609190) — Victory Herawidatama)
 - **[Settings]** Settings: Round About Phone RAM to standard marketed size ([`9b9625e`](https://github.com/PredatorOS/packages_apps_Settings/commit/9b9625e20e4e6c903475b1dd3276be7104121f69) — Victory Herawidatama)
 
@@ -106,7 +108,6 @@
 
 ## 2026-12-03
 
-- **[Vendor]** products: Point device beans manifests to PredatorOS org repositories ([`8c8433f`](https://github.com/PredatorOS/android_vendor_aospa/commit/8c8433f4bd42254f79264a5ad4d2032704d2b18a) — Victory Herawidatama)
 - **[Manifest]** manifest: Point all 71 custom repositories directly to PredatorOS org (`df487d3` — Victory Herawidatama)
 - **[packages inputmethods LatinIME]** LatinIME: Rebrand to Predator Keyboard (com.predator.inputmethod.latin) ([`f14deba`](https://github.com/PredatorOS/packages_inputmethods_LatinIME/commit/f14debaebc3dbd2b2b797be06be9babe281f3955) — Victory Herawidatama)
 - **[Settings]** Settings: Rebrand to PredatorOS with NuswantaraOS Bento homepage, About Phone spec dashboard, and PredatorWings integration ([`a1b3f52`](https://github.com/PredatorOS/packages_apps_Settings/commit/a1b3f5289db4038b6b5d394afd4f54091a36c9e9) — Victory Herawidatama)
@@ -310,4 +311,3 @@
 - **[System Core]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/core into celerity ([`5f91fc5`](https://github.com/PredatorOS/system_core/commit/5f91fc5dbe3e244f61fd09da02be9116bfd5a6dc) — Saikiran)
 - **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity ([`3f2dc5e`](https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72) — Saikiran)
 - **[Telecomm]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telecomm into celerity ([`6602e49`](https://github.com/PredatorOS/packages_services_Telecomm/commit/6602e4929bb89e859aad5d70ea4b067f09969758) — Saikiran)
-- **[Wifi]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Wifi into celerity ([`38a432d`](https://github.com/PredatorOS/packages_modules_Wifi/commit/38a432dade9c84ebd2dad7cd6191f615204d46ab) — Saikiran)

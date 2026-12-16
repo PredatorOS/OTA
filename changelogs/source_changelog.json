@@ -1,8 +1,28 @@
 {
-  "generated_at": 1797349316,
+  "generated_at": 1797379662,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797375966,
+      "date": "2026-12-15",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "f858dc6",
+      "title": "pineapple: Track FPA-Development/android_hardware_qcom_display (celerity-8650)",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/f858dc678a2d27ef3edbc39287cc2a29fa2b7881"
+    },
+    {
+      "timestamp": 1797350271,
+      "date": "2026-12-15",
+      "repo": "packages_apps_Updater",
+      "component": "System Updater",
+      "sha": "9e68eb8",
+      "title": "Updater: Fix automatic OTA notifications and add flexible check intervals",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/9e68eb82431d5538409346b3e43806393b7b00a6"
+    },
     {
       "timestamp": 1797347575,
       "date": "2026-12-15",
@@ -752,16 +772,6 @@
       "title": "fixup! Camera: Skip stream size check for whitelisted apps",
       "author": "Arian",
       "url": "https://github.com/PredatorOS/frameworks_av/commit/135cece913d20a332ce626e6fef6951ae81cafe7"
-    },
-    {
-      "timestamp": 1796342112,
-      "date": "2026-12-03",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "8c8433f",
-      "title": "products: Point device beans manifests to PredatorOS org repositories",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/8c8433f4bd42254f79264a5ad4d2032704d2b18a"
     },
     {
       "timestamp": 1796341994,
@@ -2492,16 +2502,6 @@
       "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telecomm into celerity",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_services_Telecomm/commit/6602e4929bb89e859aad5d70ea4b067f09969758"
-    },
-    {
-      "timestamp": 1795316423,
-      "date": "2026-11-22",
-      "repo": "packages_modules_Wifi",
-      "component": "Wifi",
-      "sha": "38a432d",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Wifi into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_modules_Wifi/commit/38a432dade9c84ebd2dad7cd6191f615204d46ab"
     }
   ]
 }
