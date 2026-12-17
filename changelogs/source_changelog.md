@@ -1,9 +1,15 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-17 15:10 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-17 21:43 UTC
 
 ## 2026-12-17
 
+- **[Manifest]** README: Update default zstd compression level to 9 (`3f82165` — Feel Project Alone)
+- **[Vendor]** build: Default zstd target_files compression level to 9 ([`de0b2e2`](https://github.com/PredatorOS/android_vendor_aospa/commit/de0b2e20bb1e159cc66d285cdfda0b261c7d47a3) — Feel Project Alone)
+- **[Manifest]** README: Document automatic zstd compression for target_files.zip (`91ffa56` — Feel Project Alone)
+- **[Vendor]** build: Always compress archived target_files.zip with zstd in publish_ota.sh ([`32d87b2`](https://github.com/PredatorOS/android_vendor_aospa/commit/32d87b2a8f472e1ee4fb2ab2c166b29564623db9) — Feel Project Alone)
+- **[Manifest]** README: Update PixelDrain auto-split threshold to 9.5 GB (`3a32f7b` — Feel Project Alone)
+- **[Vendor]** build: Lower PixelDrain auto-split ceiling to 9.5 GB (under 10 GB free limit) ([`06a78a5`](https://github.com/PredatorOS/android_vendor_aospa/commit/06a78a5289f98a92fa9a2c5d7676965020be9075) — Feel Project Alone)
 - **[Manifest]** README: Document PixelDrain as default publish_ota.sh backend (`fc6be31` — Feel Project Alone)
 - **[Vendor]** build: Implement PixelDrain upload as default backend in publish_ota.sh ([`74ac692`](https://github.com/PredatorOS/android_vendor_aospa/commit/74ac692753d76d3c6930a5fd5b55f7b35a531869) — Feel Project Alone)
 
@@ -62,13 +68,11 @@
 - **[device qcom common]** common: Enable UFS BSG framework for bootctrl / librecovery_updater ([`b6b902e`](https://github.com/PredatorOS/device_qcom_common/commit/b6b902ea6641853cced5d9adc99c9a48b4f4f742) — Victory Herawidatama)
 - **[Vendor]** build.sh: Use full partition images for boot/init_boot/recovery/vbmeta in delta OTAs ([`0399336`](https://github.com/PredatorOS/android_vendor_aospa/commit/0399336b61de15c76a167beaf876bbded472b14f) — Victory Herawidatama)
 - **[Bionic]** bionic: Do not cache ROM hiding state while cmdline is <pre-initialized> ([`2a6c97f`](https://github.com/PredatorOS/bionic/commit/2a6c97f8dbecef6026363a9599e6f5ebcc799f25) — Victory Herawidatama)
-- **[Vendor]** build.sh: Support inline signing with delta OTA and target_files archiving ([`7065cba`](https://github.com/PredatorOS/android_vendor_aospa/commit/7065cbab690ae41f4f0ad983c4455f7de918ea52) — Victory Herawidatama)
 
 ## 2026-12-06
 
 - **[Telephony]** Complete fix for StackOverflowError in SatelliteEntitlementController ([`1f0f3a3`](https://github.com/PredatorOS/packages_services_Telephony/commit/1f0f3a3b46df775cec0ae7d7c89c705d7c1157fd) — Venkatesh Jamge)
 - **[MediaProvider]** RESTRICT AUTOMERGE Restrict OEM metadata access in SQL query clauses ([`589fd3a`](https://github.com/PredatorOS/packages_providers_MediaProvider/commit/589fd3a9dd5ebbb1d16874c987cefc3e3d86521c) — Riya Maheshwari)
-- **[Vendor]** release: Bump security patch level to 2026-12-05 (android-security-17.0.0_r4) ([`3f262d3`](https://github.com/PredatorOS/android_vendor_aospa/commit/3f262d355d44df6db1b09f027df7da306fdfc637) — Victory Herawidatama)
 - **[Release Config]** release: Bump cp2a security patch level to 2026-12-05 (android-security-17.0.0_r4) ([`71beaa3`](https://github.com/PredatorOS/android_build_release/commit/71beaa3d5eed3cd2b15704c636a44a299edcc20b) — Victory Herawidatama)
 - **[Frameworks]** Disallow static shared library with different declaring package name ([`4351d11`](https://github.com/PredatorOS/frameworks_base/commit/4351d1141ea0b6630f952299cc0d5f138fb5cae3) — Sanjana Sunil)
 - **[Frameworks]** Prevent IWindow binder leakage and enforce caller UIDs ([`132f1ca`](https://github.com/PredatorOS/frameworks_base/commit/132f1cad685d09f0b8a37d99494e23b98500485b) — Duy Truong)
@@ -310,7 +314,3 @@
 - **[hardware nxp nfc]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/hardware/nxp/nfc into celerity ([`ec5342e`](https://github.com/PredatorOS/hardware_nxp_nfc/commit/ec5342ee953dc3fe808d07028561afb7648535cc) — Saikiran)
 - **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/frameworks/opt/telephony into celerity ([`9da0340`](https://github.com/PredatorOS/frameworks_opt_telephony/commit/9da03407e530aaa77cef6daba3da3e7a417bfa06) — Saikiran)
 - **[commonsys bluetooth]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/bluetooth into celerity ([`9e8eaef`](https://github.com/PredatorOS/vendor_qcom_opensource_commonsys_bluetooth/commit/9e8eaef3f83fb3eb1619e023e55e67c947818c05) — Saikiran)
-- **[SEPolicy]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/sepolicy into celerity ([`1b71bcf`](https://github.com/PredatorOS/system_sepolicy/commit/1b71bcf187dd30153b2a1e4ec80933a1905f7cf1) — Saikiran)
-- **[system fs fs mgr]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/fs/fs_mgr into celerity ([`2a74234`](https://github.com/PredatorOS/system_fs_fs_mgr/commit/2a742345b3b8a55a91c170452df9ef7c355f9668) — Saikiran)
-- **[System Core]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/core into celerity ([`5f91fc5`](https://github.com/PredatorOS/system_core/commit/5f91fc5dbe3e244f61fd09da02be9116bfd5a6dc) — Saikiran)
-- **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity ([`3f2dc5e`](https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72) — Saikiran)

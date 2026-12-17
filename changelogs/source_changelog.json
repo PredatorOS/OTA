@@ -1,8 +1,68 @@
 {
-  "generated_at": 1797520230,
+  "generated_at": 1797543790,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797521578,
+      "date": "2026-12-17",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "3f82165",
+      "title": "README: Update default zstd compression level to 9",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797521577,
+      "date": "2026-12-17",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "de0b2e2",
+      "title": "build: Default zstd target_files compression level to 9",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/de0b2e20bb1e159cc66d285cdfda0b261c7d47a3"
+    },
+    {
+      "timestamp": 1797521324,
+      "date": "2026-12-17",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "91ffa56",
+      "title": "README: Document automatic zstd compression for target_files.zip",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797521323,
+      "date": "2026-12-17",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "32d87b2",
+      "title": "build: Always compress archived target_files.zip with zstd in publish_ota.sh",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/32d87b2a8f472e1ee4fb2ab2c166b29564623db9"
+    },
+    {
+      "timestamp": 1797520269,
+      "date": "2026-12-17",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "3a32f7b",
+      "title": "README: Update PixelDrain auto-split threshold to 9.5 GB",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797520268,
+      "date": "2026-12-17",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "06a78a5",
+      "title": "build: Lower PixelDrain auto-split ceiling to 9.5 GB (under 10 GB free limit)",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/06a78a5289f98a92fa9a2c5d7676965020be9075"
+    },
     {
       "timestamp": 1797519831,
       "date": "2026-12-17",
@@ -404,16 +464,6 @@
       "url": "https://github.com/PredatorOS/bionic/commit/2a6c97f8dbecef6026363a9599e6f5ebcc799f25"
     },
     {
-      "timestamp": 1796631078,
-      "date": "2026-12-07",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "7065cba",
-      "title": "build.sh: Support inline signing with delta OTA and target_files archiving",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/7065cbab690ae41f4f0ad983c4455f7de918ea52"
-    },
-    {
       "timestamp": 1796554406,
       "date": "2026-12-06",
       "repo": "packages_services_Telephony",
@@ -432,16 +482,6 @@
       "title": "RESTRICT AUTOMERGE Restrict OEM metadata access in SQL query clauses",
       "author": "Riya Maheshwari",
       "url": "https://github.com/PredatorOS/packages_providers_MediaProvider/commit/589fd3a9dd5ebbb1d16874c987cefc3e3d86521c"
-    },
-    {
-      "timestamp": 1796553559,
-      "date": "2026-12-06",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "3f262d3",
-      "title": "release: Bump security patch level to 2026-12-05 (android-security-17.0.0_r4)",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/3f262d355d44df6db1b09f027df7da306fdfc637"
     },
     {
       "timestamp": 1796553559,
@@ -2462,46 +2502,6 @@
       "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/bluetooth into celerity",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/vendor_qcom_opensource_commonsys_bluetooth/commit/9e8eaef3f83fb3eb1619e023e55e67c947818c05"
-    },
-    {
-      "timestamp": 1795316446,
-      "date": "2026-11-22",
-      "repo": "system_sepolicy",
-      "component": "SEPolicy",
-      "sha": "1b71bcf",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/sepolicy into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/system_sepolicy/commit/1b71bcf187dd30153b2a1e4ec80933a1905f7cf1"
-    },
-    {
-      "timestamp": 1795316443,
-      "date": "2026-11-22",
-      "repo": "system_fs_fs_mgr",
-      "component": "system fs fs mgr",
-      "sha": "2a74234",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/fs/fs_mgr into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/system_fs_fs_mgr/commit/2a742345b3b8a55a91c170452df9ef7c355f9668"
-    },
-    {
-      "timestamp": 1795316442,
-      "date": "2026-11-22",
-      "repo": "system_core",
-      "component": "System Core",
-      "sha": "5f91fc5",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/core into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/system_core/commit/5f91fc5dbe3e244f61fd09da02be9116bfd5a6dc"
-    },
-    {
-      "timestamp": 1795316436,
-      "date": "2026-11-22",
-      "repo": "packages_services_Telephony",
-      "component": "Telephony",
-      "sha": "3f2dc5e",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72"
     }
   ]
 }
