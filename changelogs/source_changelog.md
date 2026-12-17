@@ -1,6 +1,11 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-16 00:07 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-17 15:10 UTC
+
+## 2026-12-17
+
+- **[Manifest]** README: Document PixelDrain as default publish_ota.sh backend (`fc6be31` — Feel Project Alone)
+- **[Vendor]** build: Implement PixelDrain upload as default backend in publish_ota.sh ([`74ac692`](https://github.com/PredatorOS/android_vendor_aospa/commit/74ac692753d76d3c6930a5fd5b55f7b35a531869) — Feel Project Alone)
 
 ## 2026-12-15
 
@@ -84,7 +89,6 @@
 - **[Frameworks]** SystemUI: Fix lockscreen stack UDFPS overlap and invisible Shade notifications ([`8808694`](https://github.com/PredatorOS/frameworks_base/commit/88086948b609a13a9f9ed9b49af0a556e010eb72) — Victory Herawidatama)
 - **[Settings]** Settings: Update fallback static default wallpaper to PredatorOS Apex 1.0 ([`0434f37`](https://github.com/PredatorOS/packages_apps_Settings/commit/0434f37f73838575b92ef4161e7676b4c50f76b7) — Victory Herawidatama)
 - **[Frameworks]** core: res: Set PredatorOS Apex 1.0 default wallpaper assets ([`a905032`](https://github.com/PredatorOS/frameworks_base/commit/a905032782bf8f9fe7138f273362f963ead5bc80) — Victory Herawidatama)
-- **[Vendor]** aospa: Set PredatorOS Apex 1.0 dark steel default wallpaper (phone & tablet) ([`50af9d7`](https://github.com/PredatorOS/android_vendor_aospa/commit/50af9d745d89db1e396e4f2a6d75ed4b7be116bd) — Victory Herawidatama)
 
 ## 2026-12-05
 
@@ -310,4 +314,3 @@
 - **[system fs fs mgr]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/fs/fs_mgr into celerity ([`2a74234`](https://github.com/PredatorOS/system_fs_fs_mgr/commit/2a742345b3b8a55a91c170452df9ef7c355f9668) — Saikiran)
 - **[System Core]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/system/core into celerity ([`5f91fc5`](https://github.com/PredatorOS/system_core/commit/5f91fc5dbe3e244f61fd09da02be9116bfd5a6dc) — Saikiran)
 - **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity ([`3f2dc5e`](https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72) — Saikiran)
-- **[Telecomm]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telecomm into celerity ([`6602e49`](https://github.com/PredatorOS/packages_services_Telecomm/commit/6602e4929bb89e859aad5d70ea4b067f09969758) — Saikiran)

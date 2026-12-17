@@ -1,8 +1,28 @@
 {
-  "generated_at": 1797379662,
+  "generated_at": 1797520230,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797519831,
+      "date": "2026-12-17",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "fc6be31",
+      "title": "README: Document PixelDrain as default publish_ota.sh backend",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797519830,
+      "date": "2026-12-17",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "74ac692",
+      "title": "build: Implement PixelDrain upload as default backend in publish_ota.sh",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/74ac692753d76d3c6930a5fd5b55f7b35a531869"
+    },
     {
       "timestamp": 1797375966,
       "date": "2026-12-15",
@@ -622,16 +642,6 @@
       "title": "core: res: Set PredatorOS Apex 1.0 default wallpaper assets",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/frameworks_base/commit/a905032782bf8f9fe7138f273362f963ead5bc80"
-    },
-    {
-      "timestamp": 1796522490,
-      "date": "2026-12-06",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "50af9d7",
-      "title": "aospa: Set PredatorOS Apex 1.0 dark steel default wallpaper (phone & tablet)",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/50af9d745d89db1e396e4f2a6d75ed4b7be116bd"
     },
     {
       "timestamp": 1796495886,
@@ -2492,16 +2502,6 @@
       "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telephony into celerity",
       "author": "Saikiran",
       "url": "https://github.com/PredatorOS/packages_services_Telephony/commit/3f2dc5e2791ec7571e8c3eab08f66f1c79e05f72"
-    },
-    {
-      "timestamp": 1795316433,
-      "date": "2026-11-22",
-      "repo": "packages_services_Telecomm",
-      "component": "Telecomm",
-      "sha": "6602e49",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/services/Telecomm into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_services_Telecomm/commit/6602e4929bb89e859aad5d70ea4b067f09969758"
     }
   ]
 }
