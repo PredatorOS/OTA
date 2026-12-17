@@ -1,5 +1,31 @@
 [
   {
+    "datetime": 1797516769,
+    "files": [
+      {
+        "filename": "PredatorOS-1.0-apex-20261217-1412-gms-annibale.zip",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4996:253340,payload.bin:4996:5122206123,payload_properties.txt:5122211177:156,apex_info.pb:2349:1508,care_map.pb:3904:1025,metadata:69:696,metadata.pb:833:1468",
+        "sha256": "dd9d3a01c744231606e805e17db551f873abf741f486e49f01d4ed03bdc5eb19",
+        "size": 5122214661,
+        "url": "https://cdn.pixeldrain.eu.cc/wZifuSon",
+        "os_patch_level": "2026-12-05"
+      },
+      {
+        "filename": "PredatorOS-1.0-apex-20261217-1412-gms-annibale-delta.zip",
+        "incremental_from": "1797510697",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:6285:724639,payload.bin:6285:18851486,payload_properties.txt:18857829:154,apex_info.pb:3431:1735,care_map.pb:5213:1025,metadata:69:813,metadata.pb:950:2433",
+        "sha256": "abb742d458aaff4be8c544897b61a6f9a2121b7fd5e83c9e186655ed443625a9",
+        "size": 18861191,
+        "url": "https://github.com/PredatorOS/OTA/releases/download/1.0/PredatorOS-1.0-apex-20261217-1412-gms-annibale-delta.zip",
+        "os_patch_level": "2026-12-05"
+      }
+    ],
+    "type": "official",
+    "version": "1.0"
+  },
+  {
     "datetime": 1797510697,
     "files": [
       {
