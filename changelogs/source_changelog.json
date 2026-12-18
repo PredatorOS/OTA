@@ -1,8 +1,98 @@
 {
-  "generated_at": 1797543790,
+  "generated_at": 1797614169,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797611822,
+      "date": "2026-12-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "3d03c0a",
+      "title": "Settings: Move PifFetchResult out of companion object for PifAutoUpdateJobService",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/3d03c0a82ed48386dc672eccaef24ec9817958ce"
+    },
+    {
+      "timestamp": 1797611103,
+      "date": "2026-12-18",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "df48c2e",
+      "title": "predator: Remove AOSP Calendar and Gallery replaced by Etar and Glimpse",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797610498,
+      "date": "2026-12-18",
+      "repo": "packages_apps_Updater",
+      "component": "System Updater",
+      "sha": "1f6ea28",
+      "title": "Updater: Ensure background OTA checks and progress notifications work with screen off & on lockscreen",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/1f6ea2844a517d8dc0f1355dc51932f0668912ca"
+    },
+    {
+      "timestamp": 1797609592,
+      "date": "2026-12-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "2ea853e",
+      "title": "Settings: Auto-detect latest Pixel releases for Play Integrity Fix",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/2ea853e45f4c65d90e235199d1468a9511902141"
+    },
+    {
+      "timestamp": 1797608546,
+      "date": "2026-12-18",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "275a5f9",
+      "title": "PredatorWings: Add explicit Manual and Automatic Google Drive upload controls",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797608039,
+      "date": "2026-12-18",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "bad0ed9",
+      "title": "PredatorWings: Run Predator Backup in Foreground Service with WakeLock & status bar progress",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797607532,
+      "date": "2026-12-18",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "ec01bb6",
+      "title": "PredatorWings: Focus Predator Backup cloud sync on Google Drive (OAuth 2.0 + Drive API v3)",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797606967,
+      "date": "2026-12-18",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "ab34e02",
+      "title": "PredatorWings: Add Cloud Backup upload & restore (WebDAV, S3, PixelDrain)",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797605917,
+      "date": "2026-12-18",
+      "repo": "manifest",
+      "component": "Manifest",
+      "sha": "b20e777",
+      "title": "predator: Track missing LineageOS Vanilla apps and document Vanilla build",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
     {
       "timestamp": 1797521578,
       "date": "2026-12-17",
@@ -2412,96 +2502,6 @@
       "title": "manifest: Track our android_vendor_addons fork",
       "author": "Saikiran",
       "url": ""
-    },
-    {
-      "timestamp": 1795352173,
-      "date": "2026-11-22",
-      "repo": "android_vendor_addons",
-      "component": "Vendor Addons",
-      "sha": "9db27cc",
-      "title": "UdfpsIcons: Drop the crDroid logo icon",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/android_vendor_addons/commit/9db27ccbfd962c1a4526759d758a80b699bc1734"
-    },
-    {
-      "timestamp": 1795316637,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "06a4585",
-      "title": "manifest: Track android-security-17.0.0_r3",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795316636,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "768408f",
-      "title": "manifest: Merge LA.QSSI.17.0.r1-12500-qssi.0",
-      "author": "Saikiran",
-      "url": ""
-    },
-    {
-      "timestamp": 1795316603,
-      "date": "2026-11-22",
-      "repo": "packages_providers_TelephonyProvider",
-      "component": "TelephonyProvider",
-      "sha": "5898dcf",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/providers/TelephonyProvider into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_providers_TelephonyProvider/commit/5898dcf02813a32244fb7b144ac3216292b73c5c"
-    },
-    {
-      "timestamp": 1795316603,
-      "date": "2026-11-22",
-      "repo": "packages_providers_MediaProvider",
-      "component": "MediaProvider",
-      "sha": "b931679",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/providers/MediaProvider into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_providers_MediaProvider/commit/b931679d30a3288ee2ffc53e648cdef614b32b61"
-    },
-    {
-      "timestamp": 1795316603,
-      "date": "2026-11-22",
-      "repo": "packages_modules_Bluetooth",
-      "component": "Bluetooth",
-      "sha": "d291a18",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Bluetooth into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/packages_modules_Bluetooth/commit/d291a1859d0edac7dd5a7e6c6919774fce5e2bca"
-    },
-    {
-      "timestamp": 1795316574,
-      "date": "2026-11-22",
-      "repo": "hardware_nxp_nfc",
-      "component": "hardware nxp nfc",
-      "sha": "ec5342e",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/hardware/nxp/nfc into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/hardware_nxp_nfc/commit/ec5342ee953dc3fe808d07028561afb7648535cc"
-    },
-    {
-      "timestamp": 1795316574,
-      "date": "2026-11-22",
-      "repo": "frameworks_opt_telephony",
-      "component": "Telephony",
-      "sha": "9da0340",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/frameworks/opt/telephony into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/frameworks_opt_telephony/commit/9da03407e530aaa77cef6daba3da3e7a417bfa06"
-    },
-    {
-      "timestamp": 1795316450,
-      "date": "2026-11-22",
-      "repo": "vendor_qcom_opensource_commonsys_bluetooth",
-      "component": "commonsys bluetooth",
-      "sha": "9e8eaef",
-      "title": "Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/bluetooth into celerity",
-      "author": "Saikiran",
-      "url": "https://github.com/PredatorOS/vendor_qcom_opensource_commonsys_bluetooth/commit/9e8eaef3f83fb3eb1619e023e55e67c947818c05"
     }
   ]
 }

@@ -1,6 +1,18 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-17 21:43 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-18 17:16 UTC
+
+## 2026-12-18
+
+- **[Settings]** Settings: Move PifFetchResult out of companion object for PifAutoUpdateJobService ([`3d03c0a`](https://github.com/PredatorOS/packages_apps_Settings/commit/3d03c0a82ed48386dc672eccaef24ec9817958ce) — Feel Project Alone)
+- **[Manifest]** predator: Remove AOSP Calendar and Gallery replaced by Etar and Glimpse (`df48c2e` — Feel Project Alone)
+- **[System Updater]** Updater: Ensure background OTA checks and progress notifications work with screen off & on lockscreen ([`1f6ea28`](https://github.com/PredatorOS/packages_apps_Updater/commit/1f6ea2844a517d8dc0f1355dc51932f0668912ca) — Feel Project Alone)
+- **[Settings]** Settings: Auto-detect latest Pixel releases for Play Integrity Fix ([`2ea853e`](https://github.com/PredatorOS/packages_apps_Settings/commit/2ea853e45f4c65d90e235199d1468a9511902141) — Feel Project Alone)
+- **[PredatorWings]** PredatorWings: Add explicit Manual and Automatic Google Drive upload controls (`275a5f9` — Feel Project Alone)
+- **[PredatorWings]** PredatorWings: Run Predator Backup in Foreground Service with WakeLock & status bar progress (`bad0ed9` — Feel Project Alone)
+- **[PredatorWings]** PredatorWings: Focus Predator Backup cloud sync on Google Drive (OAuth 2.0 + Drive API v3) (`ec01bb6` — Feel Project Alone)
+- **[PredatorWings]** PredatorWings: Add Cloud Backup upload & restore (WebDAV, S3, PixelDrain) (`ab34e02` — Feel Project Alone)
+- **[Manifest]** predator: Track missing LineageOS Vanilla apps and document Vanilla build (`b20e777` — Feel Project Alone)
 
 ## 2026-12-17
 
@@ -305,12 +317,3 @@
 - **[Launcher]** Launcher3: Rework Launcher folder and add super icon style ([`7355309`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/73553096779fc6035d7e7f093bd90fd76cb7855d) — Karan)
 - **[Launcher]** Launcher3: Allow set Custom folder thumbnail ([`734fada`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/734fada21dfa0fc68716d1e4005fb34b1d4aa145) — Ghosuto)
 - **[Manifest]** manifest: Track our android_vendor_addons fork (`1d8aef0` — Saikiran)
-- **[Vendor Addons]** UdfpsIcons: Drop the crDroid logo icon ([`9db27cc`](https://github.com/PredatorOS/android_vendor_addons/commit/9db27ccbfd962c1a4526759d758a80b699bc1734) — Saikiran)
-- **[Manifest]** manifest: Track android-security-17.0.0_r3 (`06a4585` — Saikiran)
-- **[Manifest]** manifest: Merge LA.QSSI.17.0.r1-12500-qssi.0 (`768408f` — Saikiran)
-- **[TelephonyProvider]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/providers/TelephonyProvider into celerity ([`5898dcf`](https://github.com/PredatorOS/packages_providers_TelephonyProvider/commit/5898dcf02813a32244fb7b144ac3216292b73c5c) — Saikiran)
-- **[MediaProvider]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/providers/MediaProvider into celerity ([`b931679`](https://github.com/PredatorOS/packages_providers_MediaProvider/commit/b931679d30a3288ee2ffc53e648cdef614b32b61) — Saikiran)
-- **[Bluetooth]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/packages/modules/Bluetooth into celerity ([`d291a18`](https://github.com/PredatorOS/packages_modules_Bluetooth/commit/d291a1859d0edac7dd5a7e6c6919774fce5e2bca) — Saikiran)
-- **[hardware nxp nfc]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/hardware/nxp/nfc into celerity ([`ec5342e`](https://github.com/PredatorOS/hardware_nxp_nfc/commit/ec5342ee953dc3fe808d07028561afb7648535cc) — Saikiran)
-- **[Telephony]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/frameworks/opt/telephony into celerity ([`9da0340`](https://github.com/PredatorOS/frameworks_opt_telephony/commit/9da03407e530aaa77cef6daba3da3e7a417bfa06) — Saikiran)
-- **[commonsys bluetooth]** Merge tag 'LA.QSSI.17.0.r1-12500-qssi.0' of https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/bluetooth into celerity ([`9e8eaef`](https://github.com/PredatorOS/vendor_qcom_opensource_commonsys_bluetooth/commit/9e8eaef3f83fb3eb1619e023e55e67c947818c05) — Saikiran)
