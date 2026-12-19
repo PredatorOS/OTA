@@ -1,9 +1,11 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 01:09 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 01:36 UTC
 
 ## 2026-12-19
 
+- **[PredatorWings]** PredatorBackup: Replace /drive/v3/about with drive.file-compatible endpoints (`307aa3c` — Feel Project Alone)
+- **[PredatorWings]** PredatorBackup: Complete OAuth token exchange before callback success page (`d868944` — Feel Project Alone)
 - **[PredatorWings]** PredatorBackup: Configure built-in Google Drive OAuth client (`13122b1` — Feel Project Alone)
 - **[PredatorWings]** PredatorBackup: Launch Google Drive browser sign-in in one tap (`2dfd70b` — Feel Project Alone)
 
@@ -318,5 +320,3 @@
 - **[Launcher]** Launcher3: Hide collapsed folder label while folder is open ([`e062d5c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/e062d5c1574469a55c31ee159516a8adff8aefdc) — Ghosuto)
 - **[Launcher]** Launcher3: Remove notification counts from folder previews ([`9575ff4`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/9575ff456cea77eb3e5b60675696c5b81ff668ec) — Ghosuto)
 - **[Launcher]** Launcher3: Improve folder animation ([`8f3d1e1`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/8f3d1e141c062bb6c6f7272f1f2ed2e3be7829b3) — Ghosuto)
-- **[Launcher]** Launcher3: Restore icon overflow in small folder previews ([`53475fc`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/53475fcb24806713de0e2c8f45aa9b2cee1b6bcd) — Ghosuto)
-- **[Launcher]** Launcher3: Add batch editing for home screen apps ([`4ede8fd`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/4ede8fdbc7e57a4773ac2b7be95418466d879dc4) — Ghosuto)
