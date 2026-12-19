@@ -1,9 +1,10 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 01:36 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 02:35 UTC
 
 ## 2026-12-19
 
+- **[PredatorWings]** PredatorBackup: Prevent background DNS/network blocking during OAuth sign-in (`7c8c9a1` — Feel Project Alone)
 - **[PredatorWings]** PredatorBackup: Replace /drive/v3/about with drive.file-compatible endpoints (`307aa3c` — Feel Project Alone)
 - **[PredatorWings]** PredatorBackup: Complete OAuth token exchange before callback success page (`d868944` — Feel Project Alone)
 - **[PredatorWings]** PredatorBackup: Configure built-in Google Drive OAuth client (`13122b1` — Feel Project Alone)
@@ -319,4 +320,3 @@
 - **[Launcher]** Launcher3: Add batch folder actions to home screen editing ([`5aa4b2c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/5aa4b2cdfae52e1a309bed77944e0a385fca3bbd) — Ghosuto)
 - **[Launcher]** Launcher3: Hide collapsed folder label while folder is open ([`e062d5c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/e062d5c1574469a55c31ee159516a8adff8aefdc) — Ghosuto)
 - **[Launcher]** Launcher3: Remove notification counts from folder previews ([`9575ff4`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/9575ff456cea77eb3e5b60675696c5b81ff668ec) — Ghosuto)
-- **[Launcher]** Launcher3: Improve folder animation ([`8f3d1e1`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/8f3d1e141c062bb6c6f7272f1f2ed2e3be7829b3) — Ghosuto)
