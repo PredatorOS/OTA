@@ -1,9 +1,16 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-18 17:16 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 01:09 UTC
+
+## 2026-12-19
+
+- **[PredatorWings]** PredatorBackup: Configure built-in Google Drive OAuth client (`13122b1` — Feel Project Alone)
+- **[PredatorWings]** PredatorBackup: Launch Google Drive browser sign-in in one tap (`2dfd70b` — Feel Project Alone)
 
 ## 2026-12-18
 
+- **[Settings]** Settings: Show Duck RKP refusals, retry delay and health ([`b5be621`](https://github.com/PredatorOS/packages_apps_Settings/commit/b5be621e7197178110859cc467c59c1976deede0) — Saikiran)
+- **[Frameworks]** DuckRkp: Respect refusals and backoff, report request health ([`12acb8b`](https://github.com/PredatorOS/frameworks_base/commit/12acb8bb4643fc44412f1e9182e90c68c623c7c0) — Saikiran)
 - **[Settings]** Settings: Move PifFetchResult out of companion object for PifAutoUpdateJobService ([`3d03c0a`](https://github.com/PredatorOS/packages_apps_Settings/commit/3d03c0a82ed48386dc672eccaef24ec9817958ce) — Feel Project Alone)
 - **[Manifest]** predator: Remove AOSP Calendar and Gallery replaced by Etar and Glimpse (`df48c2e` — Feel Project Alone)
 - **[System Updater]** Updater: Ensure background OTA checks and progress notifications work with screen off & on lockscreen ([`1f6ea28`](https://github.com/PredatorOS/packages_apps_Updater/commit/1f6ea2844a517d8dc0f1355dc51932f0668912ca) — Feel Project Alone)
@@ -155,7 +162,6 @@
 - **[Frameworks]** trickystore: Expose keybox and patch level validators ([`f9927ea`](https://github.com/PredatorOS/frameworks_base/commit/f9927ea3bebb92d52dde4d52583e172f9a153a59) — Joey)
 - **[Frameworks]** core: trickystore: Fix spoof on binder chain probe ([`95322fe`](https://github.com/PredatorOS/frameworks_base/commit/95322fe0804361dd5ee430214c860c98e430c7cb) — Pranav Vashi)
 - **[Frameworks]** core: trickystore: Treat zeroed boot hash as missing and persist boot key/hash ([`75c7a20`](https://github.com/PredatorOS/frameworks_base/commit/75c7a202e5bae7e418aed7b92db47070b0be78bc) — Joey)
-- **[Frameworks]** core: trickystore: Resolve current user with system identity and restart GMS family on RKP change ([`2a02756`](https://github.com/PredatorOS/frameworks_base/commit/2a02756dcbdbad28227df5261d01e8d2de3e0e89) — Yuan Tong)
 - **[Frameworks]** trickystore: Harden keybox parsing ([`0c54b70`](https://github.com/PredatorOS/frameworks_base/commit/0c54b70d75498c585d2b5d7e75f2d048d6e1cb5c) — Joey)
 - **[Frameworks]** trickystore: Keep the loaded keyboxes when none is usable ([`0786575`](https://github.com/PredatorOS/frameworks_base/commit/0786575bb96a37898a039deea2879871cb3ae099) — Joey)
 - **[Settings]** Settings: TrickyStore: Hide unsupported device RKP and use framework patch validator ([`dd435c8`](https://github.com/PredatorOS/packages_apps_Settings/commit/dd435c809c93d01c6a685e69ab3b88a98051e864) — Joey)
@@ -314,6 +320,3 @@
 - **[Launcher]** Launcher3: Improve folder animation ([`8f3d1e1`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/8f3d1e141c062bb6c6f7272f1f2ed2e3be7829b3) — Ghosuto)
 - **[Launcher]** Launcher3: Restore icon overflow in small folder previews ([`53475fc`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/53475fcb24806713de0e2c8f45aa9b2cee1b6bcd) — Ghosuto)
 - **[Launcher]** Launcher3: Add batch editing for home screen apps ([`4ede8fd`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/4ede8fdbc7e57a4773ac2b7be95418466d879dc4) — Ghosuto)
-- **[Launcher]** Launcher3: Rework Launcher folder and add super icon style ([`7355309`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/73553096779fc6035d7e7f093bd90fd76cb7855d) — Karan)
-- **[Launcher]** Launcher3: Allow set Custom folder thumbnail ([`734fada`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/734fada21dfa0fc68716d1e4005fb34b1d4aa145) — Ghosuto)
-- **[Manifest]** manifest: Track our android_vendor_addons fork (`1d8aef0` — Saikiran)

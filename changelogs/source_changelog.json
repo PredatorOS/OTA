@@ -1,8 +1,48 @@
 {
-  "generated_at": 1797614169,
+  "generated_at": 1797642574,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797641241,
+      "date": "2026-12-19",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "13122b1",
+      "title": "PredatorBackup: Configure built-in Google Drive OAuth client",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797641050,
+      "date": "2026-12-19",
+      "repo": "packages_apps_PredatorWings",
+      "component": "PredatorWings",
+      "sha": "2dfd70b",
+      "title": "PredatorBackup: Launch Google Drive browser sign-in in one tap",
+      "author": "Feel Project Alone",
+      "url": ""
+    },
+    {
+      "timestamp": 1797637541,
+      "date": "2026-12-18",
+      "repo": "packages_apps_Settings",
+      "component": "Settings",
+      "sha": "b5be621",
+      "title": "Settings: Show Duck RKP refusals, retry delay and health",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/packages_apps_Settings/commit/b5be621e7197178110859cc467c59c1976deede0"
+    },
+    {
+      "timestamp": 1797637540,
+      "date": "2026-12-18",
+      "repo": "frameworks_base",
+      "component": "Frameworks",
+      "sha": "12acb8b",
+      "title": "DuckRkp: Respect refusals and backoff, report request health",
+      "author": "Saikiran",
+      "url": "https://github.com/PredatorOS/frameworks_base/commit/12acb8bb4643fc44412f1e9182e90c68c623c7c0"
+    },
     {
       "timestamp": 1797611822,
       "date": "2026-12-18",
@@ -1182,16 +1222,6 @@
       "title": "core: trickystore: Treat zeroed boot hash as missing and persist boot key/hash",
       "author": "Joey",
       "url": "https://github.com/PredatorOS/frameworks_base/commit/75c7a202e5bae7e418aed7b92db47070b0be78bc"
-    },
-    {
-      "timestamp": 1796337798,
-      "date": "2026-12-03",
-      "repo": "frameworks_base",
-      "component": "Frameworks",
-      "sha": "2a02756",
-      "title": "core: trickystore: Resolve current user with system identity and restart GMS family on RKP change",
-      "author": "Yuan Tong",
-      "url": "https://github.com/PredatorOS/frameworks_base/commit/2a02756dcbdbad28227df5261d01e8d2de3e0e89"
     },
     {
       "timestamp": 1796337798,
@@ -2472,36 +2502,6 @@
       "title": "Launcher3: Add batch editing for home screen apps",
       "author": "Ghosuto",
       "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/4ede8fdbc7e57a4773ac2b7be95418466d879dc4"
-    },
-    {
-      "timestamp": 1795361382,
-      "date": "2026-11-22",
-      "repo": "packages_apps_Launcher3",
-      "component": "Launcher",
-      "sha": "7355309",
-      "title": "Launcher3: Rework Launcher folder and add super icon style",
-      "author": "Karan",
-      "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/73553096779fc6035d7e7f093bd90fd76cb7855d"
-    },
-    {
-      "timestamp": 1795358763,
-      "date": "2026-11-22",
-      "repo": "packages_apps_Launcher3",
-      "component": "Launcher",
-      "sha": "734fada",
-      "title": "Launcher3: Allow set Custom folder thumbnail",
-      "author": "Ghosuto",
-      "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/734fada21dfa0fc68716d1e4005fb34b1d4aa145"
-    },
-    {
-      "timestamp": 1795352250,
-      "date": "2026-11-22",
-      "repo": "manifest",
-      "component": "Manifest",
-      "sha": "1d8aef0",
-      "title": "manifest: Track our android_vendor_addons fork",
-      "author": "Saikiran",
-      "url": ""
     }
   ]
 }
