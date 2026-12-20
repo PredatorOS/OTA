@@ -1,6 +1,10 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-19 02:35 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-20 20:59 UTC
+
+## 2026-12-20
+
+- **[Vendor]** products: Add Xiaomi 15 (dada) support ([`5a06f51`](https://github.com/PredatorOS/android_vendor_aospa/commit/5a06f51b3279c9da45f617dac7da8ac844398840) — Feel Project Alone)
 
 ## 2026-12-19
 
@@ -319,4 +323,3 @@
 - **[Launcher]** Launcher3: Square big folders off the Search pill and frost home folders ([`daccff0`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/daccff000f8e909cd61f7a46fc75ac585fdcb3d7) — Saikiran)
 - **[Launcher]** Launcher3: Add batch folder actions to home screen editing ([`5aa4b2c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/5aa4b2cdfae52e1a309bed77944e0a385fca3bbd) — Ghosuto)
 - **[Launcher]** Launcher3: Hide collapsed folder label while folder is open ([`e062d5c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/e062d5c1574469a55c31ee159516a8adff8aefdc) — Ghosuto)
-- **[Launcher]** Launcher3: Remove notification counts from folder previews ([`9575ff4`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/9575ff456cea77eb3e5b60675696c5b81ff668ec) — Ghosuto)
