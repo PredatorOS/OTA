@@ -1,9 +1,10 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-20 20:59 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-21 03:38 UTC
 
 ## 2026-12-20
 
+- **[Vendor]** dada: Inherit optional dada-miuicamera makefile if present ([`1b4176c`](https://github.com/PredatorOS/android_vendor_aospa/commit/1b4176cabba8997ba52cade46aad5039a9793cb2) — Feel Project Alone)
 - **[Vendor]** products: Add Xiaomi 15 (dada) support ([`5a06f51`](https://github.com/PredatorOS/android_vendor_aospa/commit/5a06f51b3279c9da45f617dac7da8ac844398840) — Feel Project Alone)
 
 ## 2026-12-19
@@ -92,7 +93,6 @@
 - **[System Updater]** Updater: Fix stale installed updates, add Patch/Full switcher, and redesign for PredatorOS Apex ([`749c22c`](https://github.com/PredatorOS/packages_apps_Updater/commit/749c22cba26cc84bb00954653043a545e8a251ff) — Victory Herawidatama)
 - **[Vendor]** build.sh: Append UTC build time (-HHMM) to output package filenames ([`6f9db18`](https://github.com/PredatorOS/android_vendor_aospa/commit/6f9db186b030e79c7e4c577165e5b236d96ff531) — Victory Herawidatama)
 - **[device qcom common]** common: Enable UFS BSG framework for bootctrl / librecovery_updater ([`b6b902e`](https://github.com/PredatorOS/device_qcom_common/commit/b6b902ea6641853cced5d9adc99c9a48b4f4f742) — Victory Herawidatama)
-- **[Vendor]** build.sh: Use full partition images for boot/init_boot/recovery/vbmeta in delta OTAs ([`0399336`](https://github.com/PredatorOS/android_vendor_aospa/commit/0399336b61de15c76a167beaf876bbded472b14f) — Victory Herawidatama)
 - **[Bionic]** bionic: Do not cache ROM hiding state while cmdline is <pre-initialized> ([`2a6c97f`](https://github.com/PredatorOS/bionic/commit/2a6c97f8dbecef6026363a9599e6f5ebcc799f25) — Victory Herawidatama)
 
 ## 2026-12-06

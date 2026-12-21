@@ -1,8 +1,18 @@
 {
-  "generated_at": 1797800382,
+  "generated_at": 1797824302,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797806773,
+      "date": "2026-12-20",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "1b4176c",
+      "title": "dada: Inherit optional dada-miuicamera makefile if present",
+      "author": "Feel Project Alone",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/1b4176cabba8997ba52cade46aad5039a9793cb2"
+    },
     {
       "timestamp": 1797790831,
       "date": "2026-12-20",
@@ -612,16 +622,6 @@
       "title": "common: Enable UFS BSG framework for bootctrl / librecovery_updater",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/device_qcom_common/commit/b6b902ea6641853cced5d9adc99c9a48b4f4f742"
-    },
-    {
-      "timestamp": 1796657468,
-      "date": "2026-12-07",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "0399336",
-      "title": "build.sh: Use full partition images for boot/init_boot/recovery/vbmeta in delta OTAs",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/0399336b61de15c76a167beaf876bbded472b14f"
     },
     {
       "timestamp": 1796648063,
