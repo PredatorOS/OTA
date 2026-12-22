@@ -1,6 +1,11 @@
 # PredatorOS Source Changelog
 
-> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-21 03:38 UTC
+> Automatically generated from `PredatorOS` (`celerity`) · Last updated: 2026-12-22 22:41 UTC
+
+## 2026-12-22
+
+- **[Vendor]** marble: Add inline kernel-headers template for barista ([`c5d9ee4`](https://github.com/PredatorOS/android_vendor_aospa/commit/c5d9ee495bbde99efa534e9cfa2ae1ad08ff24ec) — Victory Herawidatama)
+- **[Vendor]** products: Update POCO F5 (marble) for PredatorOS (celerity) ([`7186e0b`](https://github.com/PredatorOS/android_vendor_aospa/commit/7186e0bec7c604f86aee27c10dfcb1e915a346d9) — Victory Herawidatama)
 
 ## 2026-12-20
 
@@ -91,7 +96,6 @@
 
 - **[Vendor]** build: Emit os_patch_level and support --delta-url in OTA JSON generator ([`61b8515`](https://github.com/PredatorOS/android_vendor_aospa/commit/61b85152bd324388d1ff1369945389f5679c4cb6) — Victory Herawidatama)
 - **[System Updater]** Updater: Fix stale installed updates, add Patch/Full switcher, and redesign for PredatorOS Apex ([`749c22c`](https://github.com/PredatorOS/packages_apps_Updater/commit/749c22cba26cc84bb00954653043a545e8a251ff) — Victory Herawidatama)
-- **[Vendor]** build.sh: Append UTC build time (-HHMM) to output package filenames ([`6f9db18`](https://github.com/PredatorOS/android_vendor_aospa/commit/6f9db186b030e79c7e4c577165e5b236d96ff531) — Victory Herawidatama)
 - **[device qcom common]** common: Enable UFS BSG framework for bootctrl / librecovery_updater ([`b6b902e`](https://github.com/PredatorOS/device_qcom_common/commit/b6b902ea6641853cced5d9adc99c9a48b4f4f742) — Victory Herawidatama)
 - **[Bionic]** bionic: Do not cache ROM hiding state while cmdline is <pre-initialized> ([`2a6c97f`](https://github.com/PredatorOS/bionic/commit/2a6c97f8dbecef6026363a9599e6f5ebcc799f25) — Victory Herawidatama)
 
@@ -322,4 +326,3 @@
 
 - **[Launcher]** Launcher3: Square big folders off the Search pill and frost home folders ([`daccff0`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/daccff000f8e909cd61f7a46fc75ac585fdcb3d7) — Saikiran)
 - **[Launcher]** Launcher3: Add batch folder actions to home screen editing ([`5aa4b2c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/5aa4b2cdfae52e1a309bed77944e0a385fca3bbd) — Ghosuto)
-- **[Launcher]** Launcher3: Hide collapsed folder label while folder is open ([`e062d5c`](https://github.com/PredatorOS/packages_apps_Launcher3/commit/e062d5c1574469a55c31ee159516a8adff8aefdc) — Ghosuto)

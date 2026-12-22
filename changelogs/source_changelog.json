@@ -1,8 +1,28 @@
 {
-  "generated_at": 1797824302,
+  "generated_at": 1797979303,
   "branch": "celerity",
   "days": 45,
   "commits": [
+    {
+      "timestamp": 1797964605,
+      "date": "2026-12-22",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "c5d9ee4",
+      "title": "marble: Add inline kernel-headers template for barista",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/c5d9ee495bbde99efa534e9cfa2ae1ad08ff24ec"
+    },
+    {
+      "timestamp": 1797963909,
+      "date": "2026-12-22",
+      "repo": "android_vendor_aospa",
+      "component": "Vendor",
+      "sha": "7186e0b",
+      "title": "products: Update POCO F5 (marble) for PredatorOS (celerity)",
+      "author": "Victory Herawidatama",
+      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/7186e0bec7c604f86aee27c10dfcb1e915a346d9"
+    },
     {
       "timestamp": 1797806773,
       "date": "2026-12-20",
@@ -602,16 +622,6 @@
       "title": "Updater: Fix stale installed updates, add Patch/Full switcher, and redesign for PredatorOS Apex",
       "author": "Victory Herawidatama",
       "url": "https://github.com/PredatorOS/packages_apps_Updater/commit/749c22cba26cc84bb00954653043a545e8a251ff"
-    },
-    {
-      "timestamp": 1796660452,
-      "date": "2026-12-07",
-      "repo": "android_vendor_aospa",
-      "component": "Vendor",
-      "sha": "6f9db18",
-      "title": "build.sh: Append UTC build time (-HHMM) to output package filenames",
-      "author": "Victory Herawidatama",
-      "url": "https://github.com/PredatorOS/android_vendor_aospa/commit/6f9db186b030e79c7e4c577165e5b236d96ff531"
     },
     {
       "timestamp": 1796660272,
@@ -2492,16 +2502,6 @@
       "title": "Launcher3: Add batch folder actions to home screen editing",
       "author": "Ghosuto",
       "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/5aa4b2cdfae52e1a309bed77944e0a385fca3bbd"
-    },
-    {
-      "timestamp": 1795362203,
-      "date": "2026-11-22",
-      "repo": "packages_apps_Launcher3",
-      "component": "Launcher",
-      "sha": "e062d5c",
-      "title": "Launcher3: Hide collapsed folder label while folder is open",
-      "author": "Ghosuto",
-      "url": "https://github.com/PredatorOS/packages_apps_Launcher3/commit/e062d5c1574469a55c31ee159516a8adff8aefdc"
     }
   ]
 }
